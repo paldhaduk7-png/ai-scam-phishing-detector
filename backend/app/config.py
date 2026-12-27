@@ -1,3 +1,4 @@
+
 """
 Centralized Backend Configuration Module.
 Provides application-level settings, API metadata, and CORS parameters
@@ -6,7 +7,7 @@ with safe local-development defaults and environment variable overrides.
 
 import os
 from pathlib import Path
-from typing import List
+from typing import List, Optional
 from dotenv import load_dotenv
 
 # Load backend/.env if present
@@ -151,6 +152,14 @@ class Settings:
         # Deep Learning Model Control (set DISABLE_DL=true on memory-constrained platforms like Render Free tier)
         disable_dl_raw = os.getenv("DISABLE_DL", "false").strip().lower()
         self.disable_dl: bool = disable_dl_raw in ("true", "1", "yes")
+
+        # Gemini / RAG Configuration (optional; ML/DL detection works without it)
+        self.google_api_key: Optional[str] = (os.getenv("GOOGLE_API_KEY") or "").strip() or None
+
+    @property
+    def is_gemini_configured(self) -> bool:
+        """Returns True if a non-empty Gemini API key is configured."""
+        return bool(self.google_api_key)
 
 
 # Singleton application settings instance
