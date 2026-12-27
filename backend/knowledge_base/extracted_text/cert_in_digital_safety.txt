@@ -1,0 +1,733 @@
+Source: cert_in_digital_safety.pdf
+
+============================================================
+--- Page 1 ---
+============================================================
+For Digital Nagriks & Digital
+Enterprises 
+DIGITAL SAFETY
+COMPASS
+HANDBOOK  
+Indian Computer Emergency 
+Response Team 
+[CERT-In]
+By
+ On the occasion of 
+Safer Internet Day
+11th Feb 2025
+Security is
+our first
+priority
+
+============================================================
+--- Page 2 ---
+============================================================
+14
+15
+16
+17
+18
+Table of Contents
+19
+11
+12
+13
+Preface
+Phishing Website Scams
+Digital Arrest
+Package Fraud 
+Cash-on-Delivery (CoD) Scams
+Banking App Frauds
+Phone Scams
+Fake Job Proposals
+Emotional Manipulation
+Lottery and Prize Frauds
+Fake Technical Assistance 
+Online Payment Scams
+Fake Charity Appeal
+Fraudulent Loan App Scam
+Fake Trading Apps
+Awareness Materials
+Contact Us
+03
+04
+05
+06
+07
+08
+09
+10
+C E R T - I n ’ sC E R T - I n ’ sC E R T - I n ’ s
+Digital Safety
+Compass
+Handbook
+
+============================================================
+--- Page 3 ---
+============================================================
+PREFACE
+The Indian Computer Emergency Response Team (CERT-In)
+is a Government Organization under the Ministry of
+Electronics and Information Technology (MeitY), Gov ernment
+of India established with the objective of securing  Indian
+cyber space. CERT-In provides Incident Prevention a nd
+Response services as well as Security Quality Manag ement
+Services.
+CERT-In has been designated to serve as the nationa l
+agency for incident response under Section 70B of t he
+Information Technology Act, 2000 (Amendment 2008). As
+part of services of CERT-In, for the creation of aw areness in
+the area of cybersecurity as well as training/upgra ding the
+technical know-how of various stakeholders, CERT-In  is
+observing the Safer Internet Day on 11th February, 2025.
+This Digital Safety Compass Handbook for Digital Na griks
+and Digital Enterprises is released as a part of CE RT-In's
+awareness initiatives to educate the users on the b est
+practices that need to be followed for using the in ternet in a
+safe and secure manner.
+Enhancing 
+Cyber Security
+ in  India
+03
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 4 ---
+============================================================
+Safety Practices
+PHISHING
+WEBSITE SCAMS
+Scammers create fake websites and steal personal information such
+as banking details, card details, personal information.
+Be cautious while clicking on links &
+attachments in emails received from
+strangers. 
+Never share sensitive details like
+passwords or PINs via email or text.
+Watch for poor grammar or spelling
+mistakes, which can be signs of phishing.
+Use unique, complex passwords for each
+account.
+Expand and verify shortened URLs before
+clicking on them.
+Don't bite 
+the 
+phishing
+bait
+How Attacks Work
+Scammer sends
+fake email.
+Email arrives in
+inbox with a link .
+Victim click on
+the link.
+Fake website asks
+sensitive information.
+Victim's enters
+the information.
+Unauthorized access
+and data misuse.
+04
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 5 ---
+============================================================
+Initial Contact
+The Accusation
+Scare Tactics and Urgency
+Scammers impersonate authorities by sending urgent messages
+about legal actions via texts, calls, and social media apps.  
+Targets are falsely accused of carrying out illegal activity, and
+they are threatened using legal jargon and fake case numbers.
+Scammers pressure victims to act fast by threatening arrest or
+fines. If questioned, they behave aggressive and make harsher
+threats to scare the victim into complying.
+Victims get messages/calls claiming that they're under
+investigation for doing illegal activities.
+DIGITAL
+ARREST
+Beware of fake
+official calls. Stay
+calm, don't panic.
+Government agencies
+do not use WhatsApp
+and Skype for official
+communication.
+Legitimate law
+enforcement never asks
+for payment details.
+S
+A
+F
+E
+G
+U
+A
+R
+D
+S
+05
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 6 ---
+============================================================
+Scammers claim your package
+was seized for illegal items like
+drugs or prohibited items. Ignore
+such calls, emails, or messages.
+Package 
+Fraud 
+SEIZED
+SEIZED
+SEIZED
+Scammers
+pretend to be
+delivery
+workers/
+Customer care
+executives to
+trick people.
+They tell
+victims that
+their package
+has illegal
+items and
+make them
+scared.
+The call is
+passed to fake
+Law
+enforcement
+officers to
+create a fake
+threat.
+Victims are
+threatened to
+pay money to
+avoid arrest
+and
+reputational
+damage.
+     Safety Practices
+Beware of unsolicited calls or messages.
+Verify claims with official sources.
+Do not transfer money under pressure
+Never share sensitive personal information.
+Resist threats and urgency tactics.
+06
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 7 ---
+============================================================
+Stay alert, stay safe!
+Scammers send
+fake or low-quality
+products after
+collecting cash.
+They may send
+random packages,
+expecting you to pay
+without questioning.
+Restrictions on
+checking parcels
+beforehand help
+scammers deceive
+buyers.
+CASH-ON-DELIVERY
+(COD) SCAMS
+Research sellers and their reviews
+before buying. Use trusted websites
+to avoid fake sellers.
+Stay aware of what you’ve ordered. If
+a package arrives unexpectedly,
+don’t accept it.
+If you didn’t order it, say no! Don’t feel
+pressurized to pay.
+check for secure online payment
+options with buyer protection .
+07
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 8 ---
+============================================================
+BANKING  APP 
+FRAUDS
+Scammers trick users into installing fake banking apps to steal
+credentials and empty their accounts.
+Victims receive
+an SMS or
+WhatsApp
+message about
+a security issue.
+A fake banking
+app (.apk file)
+is sent for
+installation.
+The app
+mimics a bank
+login to steal
+credentials and
+OTPs.
+Attackers
+intercept OTPs
+to access and
+drain bank
+accounts.
+Protect Yourself
+Avoid downloading
+apps from unknown
+sources and third
+party platforms.
+Banks never ask to
+download any apk
+file/app through social
+media platforms.
+Never share otp,
+banking
+credentials with
+anyone.
+ 08
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 9 ---
+============================================================
+Unknown
+Tries to steal your personal or
+financial details by asking directly.
+Tricks you into downloading
+harmful software or giving remote
+access to your device.
+Falsely claims your bank or online
+accounts are hacked to make you
+panic.
+PHONE SCAMS
+Victims receive calls claiming to be from
+telecom regulators/banks/service
+providers stating there’s an issue with
+their service and scammers ask to install
+app or click links for remote access. 
+If in doubt, contact
+the organization
+directly using official
+channels.
+Block scam numbers
+immediately to
+prevent repeat calls
+and stay safe.
+Never share
+personal, financial, or
+login details over the
+phone.
+Stay Alert, Stay Secure
+09
+PAUSE AND THINK
+the caller is likely to
+be a scam
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 10 ---
+============================================================
+Red Flags in Job Offers
+FAKE
+JOB
+PROPOSALS
+Unexpected contact from a
+recruiter via text or encrypted
+platforms.
+Promises of high income with
+minimal effort from home.
+Rapid hiring with no interviews
+or qualifications discussed.
+Asked to pay a fee or top up
+an account to start tasks.
+Tasks involve money transfers,
+purchases, or package
+handling.
+Verify job offers carefully, even
+on trusted platforms.
+Genuine employers don't ask
+for upfront payments or fees.
+Avoid sharing personal or
+banking details with unverified
+recruiters.
+Be cautious of pressure tactics
+and rushed offers.
+     Safety Practices
+Scammers promise
+fake high-paying jobs
+with little effort,
+aiming to steal your
+money and identity.
+10
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 11 ---
+============================================================
+BE CAUTIOUS
+Urgency & Scarcity
+Attackers use urgent offers
+or emergencies to pressure
+quick decisions.
+Confusion &
+Complexity
+Scammers create
+fake emergencies to
+rush decisions.
+Authority & Trust
+Attackers impersonate trusted
+ figures to manipulate victims.
+Fear & Intimidation
+Threats of legal
+action or account
+suspension pressure
+victims to act quickly.
+Hope & Excitement
+Scammers lure victims
+with fake rewards, job
+offers, or emotional bonds.
+Emotional manipulation scams use fake profiles to exploit victims for
+money. 
+EMOTIONAL
+MANIPULATION
+Avoid sharing personal details with
+unfamiliar individuals. 
+Remain cautious regarding
+unsolicited messages. 
+Conduct thorough research prior to
+committing to any financial
+decisions. 
+Always inquire for clarification when
+uncertain. 
+ 11
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 12 ---
+============================================================
+Be Alert
+Some scammers might try to
+trick you by claiming you've won
+a contest in order to steal your
+money or personal information.
+They often request advance
+payments for things like fees or
+taxes to supposedly release your
+prize.
+Victims, hoping to receive
+something special, may send
+money or share their information,
+only to find that no prize ever
+arrives, exposing the scam for
+what it is.
+LOTTERY AND PRIZE
+FRAUDS
+Avoid clicking on
+shortened links.
+Stick to websites starting
+with https://. 
+Always verify authenticity
+before responding.
+Never pay an advance fee to claim
+competition prizes. 
+ 12
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 13 ---
+============================================================
+Beware of calls, emails, or pop-ups claiming your computer has
+issues. Scammers often pose as trusted companies to create fear.
+ Useful Techniques
+FAKE 
+TECHNICAL
+ASSISTANCE 
+Hang up if someone claims
+your computer has a
+problem; scammers often
+use fake caller IDs.
+Avoid calling numbers or
+clicking links in pop-ups
+warning of system issues.
+Contact your security
+software provider directly
+using official contact
+details.
+Seek help only from
+verified cybersecurity
+professionals.
+Never share passwords or
+grant remote access to
+unverified contacts.Direct to fake
+websites for
+sensitive info.
+Request remote
+access.
+Enrolls in Fake
+Programs.
+Install malware for
+password access.
+Demand credit
+card info for scams.
+Try to sell worthless
+service/software.
+13
+Scammer’s Tactics
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 14 ---
+============================================================
+Has a stranger ‘accidentally’ sent you money on a payment app?
+Beware — it might be an online payment app scam.
+ONLINE PAYMENT
+SCAMS
+Impersonation 
+ E-Commerce
+Lottery or jackpot 
+Customer support
+Ways used by Scammers
+Lucrative investments 
+ Safety Practices
+Verify urgent payment requests through direct
+communication or unique personal questions.
+You don't need a UPI PIN or OTP to receive
+money.
+Be cautious of offers that seem too good to be
+true.
+Monitor financial statements regularly for
+unauthorized activity.
+ 14
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 15 ---
+============================================================
+FAKE CHARITY APPEAL
+Do’s Dont’s
+Charity scammers pretend to be from real charities and
+contact people by phone, email, social media, or in
+person. They create fake websites and materials to look
+trustworthy. 
+Ask questions about the
+charity’s mission and
+spending.
+Donate securely through
+official platforms.
+Most legitimate charity
+organisation websites
+use .org rather than
+.com.
+Be cautious of urgent or
+emotional appeals.
+Don’t send cash or gift
+cards.
+Don’t trust links from
+random emails or
+messages.
+Don’t share personal
+or financial details
+with strangers.
+Don’t rush into
+donating without
+proper verification.
+15
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 16 ---
+============================================================
+Safety Practices
+Legitimate lenders don’t request upfront fees. Avoid those demanding
+payment before loan disbursement. 
+ Be cautious of unsolicited loan offers promising guaranteed approval
+without credit checks. 
+Carefully scrutinize interest rates and terms; if they seem too good to
+be true, they likely are. 
+Make sure the app has a Reserve Bank of India's (RBI's) 
+      mobile-only Non-Banking Financial Company (NBFC) license to 
+      give loans.
+ 16
+Fake loan app scams target individuals in financial need and distress.
+Scammers pose as legitimate lenders, offering quick loans with little or
+no paperwork. 
+FRAUDULENT LOAN
+APP SCAM
+Scammers target
+vulnerable people via fake
+websites, ads, or emails.
+ Once victims show interest,
+fraudsters ask for advance
+fees, or bank access and
+makes the victim to install
+malicious apps.
+Victims are lured into
+high-interest loans,
+making repayment
+nearly impossible.
+Scammers extort money
+by manipulating photos
+and threatening victims.
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 17 ---
+============================================================
+Safety Tactics
+17
+FAKE TRADING 
+APPS
+The fraudulent trading app scam involves
+creating deceptive apps to trick investors,
+promising high returns with low risk to lure you
+into investing.
+Scammers try
+to contact
+victims 
+through social
+media and
+establish trust.
+After gaining
+trust, scammers
+offer a fake
+trading app as a
+profitable
+investment.
+The app falsely
+shows rising
+investments,
+misleading
+victims into
+investing more.
+Scammers
+impose hidden
+fees when
+victims withdraw
+funds, hindering
+their recovery
+efforts.
+Ensure your broker is SEBI-
+registered. Verify on SEBI’s
+official website.
+Use the official app or
+website of a registered
+broker for fund transfers.
+Some influencers may
+promote fake investments.
+Research before trusting
+their advice.
+Avoid transferring money to
+personal accounts; always
+use the official app or
+website of a registered
+broker.
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 18 ---
+============================================================
+Check CERT-In's latest
+advisories at:
+https://www.cert-
+in.org.in/s2cMainServlet?
+pageid=PUBADVLIST 
+Check CERT-In's latest
+vulnerabilities notes at:
+https://www.cert-
+in.org.in/s2cMainServle
+t?pageid=VLNLIST 
+Guidelines for Secure Application Design, Development,
+Implementation & Operations:
+https://www.cert-in.org.in/PDF/
+Application_Security_Guidelines.pdf 
+Awareness Booklets:
+https://www.cert-in.org.in/AwarenessBooklets.jsp
+Guidelines on Information Security Practices for
+Government Entities:
+https://www.cert-in.org.in/PDF/guidelinesgovtentities.pdf
+Technical Guidelines on SOFTWARE BILL OF MATERIALS
+(SBOM):
+https://www.cert-in.org.in/PDF/SBOM_Guidelines.pdf
+18
+Security Tools
+https://www.csk.gov.in/security-tools.html
+AWARENESS MATERIALS
+csk@cert-in.org.in
+Announcements
+https://www.csk.gov.in/announcements/index.html
+CERT-In’s Digital Safety
+Compass Handbook
+
+============================================================
+--- Page 19 ---
+============================================================
+Information Desk
+Phone: +91-11-24368551
+Fax: +91-11-24368546
+24X7 Incident Response Help Desk
+ +91-11-24368572
+Toll Free Phone: +91-1800-11-4949  
+Toll Free Fax: +91-1800-11-6969
+Training/Awareness
+Tel: +91-11-22902600 Ext: 1012
+Indian Computer Emergency Response Team
+Government of India, Ministry of Electronics and
+Information Technology, 
+Electronics Niketan, 6, CGO Complex, Lodhi Road,
+New Delhi-110003
+https://www.cert-in.org.in https://www.csk.gov.in
+@cert_india
+FOLLOW US ON
+@IndianCERT
+FOR REPORTING CYBER
+SECURITY INCIDENTS TO 24/7
+INCIDENT RESPONSE HELP
+DESK
+incident@cert-in.org.in
+FOR QUERIES RELATED TO
+BOTNET CLEANING
+INITIATIVE
+csk@cert-in.org.in
+FOR INDUSTRY &
+ACADEMIA
+COLLABORATION
+collaboration@cert-in.org.in
+FOR REPORTING CYBER
+SECURITY VULNERABILITIES
+vdisclose@cert-in.org.in
+CERT-IN 
+INFORMATION DESK
+info@cert-in.org.in
+subscribe@cert-in.org.in
+advisory@cert-in.org.in 
+FOR TRAININGS/
+AWARENESS PROGRAMMES
+training@cert-in.org.in
+For Reporting Cyber Fraud &
+Crime to I4C:
+https://www.cybercrime.gov.in/
+or call 1930
+19
+CERT-In’s Digital Safety
+Compass Handbook

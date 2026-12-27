@@ -1,0 +1,338 @@
+Source: ai_phishing_guide.pdf
+
+============================================================
+--- Page 1 ---
+============================================================
+ORGANISED BY
+AI AWARENESS GUIDE
+INDIAN COMPUTER EMERGENCY  
+RESPONSE TEAM
+NATIONAL CYBER SECURITY
+AWARENESS MONTH  
+ (OCTOBER 2026)
+Follow us :
+@IndianCERT @cert_india
+BUILD A CUL TURE OF CYBER HYGIENE
+#CyberHygieneOurCulture
+
+============================================================
+--- Page 2 ---
+============================================================
+Table of Contents
+Preface
+AI-enhanced phishing & social engineering
+Voice & video deepfakes (vishing)
+AI-assisted malware & automated attacks
+F ake Websites & Identity Theft
+Red flags checklist
+Online safety
+Device safety
+Use AI responsibly 
+ Choose Trusted Apps
+Report cyber security incidents to CERT-In
+3
+Follow us :
+@IndianCERT @cert_india
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+
+============================================================
+--- Page 3 ---
+============================================================
+Preface
+Artificial Intelligence (AI) is transforming the way we live, work, and
+communicate. It enables innovation, improves productivity, and
+helps solve complex problems across different sectors. However,
+the same technology is also being misused by threat actors to
+create more advanced and convincing cyber threats. 
+AI is making digital threats more difficult to identify because
+attackers can now create highly realistic emails, messages, audio,
+videos, and websites. Traditional warning signs, such as poor
+grammar, unusual formatting, or obvious mistakes, may no longer
+be reliable indicators. Verification and responsible digital practices
+have become more important than ever.
+AI tools and smart devices we use every day can introduce new
+privacy and security risks if they are not used carefully. Sharing
+personal or confidential information with untrusted AI applications,
+granting unnecessary permissions, or relying on AI generated
+information without verification may expose individuals and
+organizations to security risks.
+This booklet by Indian Computer Emergency Response Team (CERT-
+In) on “AI Cyber Awareness” is designed for everyday citizens,
+employees, and digital users, not only cybersecurity professionals.
+It explains how AI is changing the digital threat landscape and
+provides simple, practical steps that everyone can follow to protect
+personal information, devices, and online identity.
+3
+Follow us :
+@IndianCERT @cert_india
+
+============================================================
+--- Page 4 ---
+============================================================
+Follow us :
+@IndianCERT @cert_india
+AI-ENHANCED PHISHING & SOCIAL ENGINEERING
+Threat actors now send emails and texts that look real and error free.
+They use details about you, such as your job, services you use, or recent
+activities, to make messages feel personal. Since these messages are
+well written, they can be much harder to spot.
+How It Works ?
+The message feels highly specific to you but arrives unexpectedly.
+It uses an urgent or threatening tone and demands immediate action.
+It asks you to click a link, verify an account, reset a password, or make a
+payment.
+The sender’s address looks almost right, but not quite.
+How to Identify ?
+Do not click links in unsolicited m essages. Go directly to the
+official website or app instead.
+Verify requests through a separate, trusted contact channel, such
+as an official phone number or app.
+Never enter credentials or OTPs on a page reached through a
+message link.
+Report and delete suspicious messages, then block the sender .
+How to Stay Safe ?
+4
+
+============================================================
+--- Page 5 ---
+============================================================
+Follow us :
+@IndianCERT @cert_india
+VOICE & VIDEO DEEPFAKES (VISHING)
+Threat actors can clone voices or create fake videos that look and
+sound real. They may pose as family, colleagues, or officials to pressure
+you into sharing sensitive information, sending money, or acting quickly.
+How It Works ?
+Unusual urgency, panic, or requests for secrecy, such as don’t tell
+anyone.
+A slightly off tone, pacing, background noise, or audio quality.
+Requests to bypass normal verification or approval processes.
+Requests for payment via gift cards, cryptocurrency, or wire transfer .
+How to Identify ?
+Hang up and call the p erson back using their known, saved
+number .
+Set a family or workplace safe word to verify identity in
+emergencies.
+Never authorize payments based on a call or video alone. Confirm
+in writing through a separate channel.
+Pause before reacting. Threat actors rely on panic to cloud your
+judgment.
+How to Stay Safe ?
+5
+
+============================================================
+--- Page 6 ---
+============================================================
+Follow us :
+@IndianCERT @cert_india
+AI-ASSISTED MALWARE & AUTOMATED ATTACKS
+Threat actors use AI tools to create or hide malicious code, test stolen
+passwords across multiple sites, and identify systems that need
+updates. This makes attacks faster and more widespread.
+How It Works ?
+Unexpected login alerts, password reset emails, or MFA prompts you
+didn't request
+Unfamiliar devices or sessions listed in your account activity
+Antivirus warnings, pop-ups, or unusually slow device performance
+Files, settings, or browser extensions you don't recognize
+How to Identify ?
+Use a unique, strong password for every account. 
+Enable multi factor authentication (MFA) on all important
+accounts.
+Keep antivirus software, systems, and apps up to date.
+Act immediately on unexpected login or MFA alerts.
+How to Stay Safe ?
+6
+
+============================================================
+--- Page 7 ---
+============================================================
+Follow us :
+@IndianCERT @cert_india
+Fake Websites & Identity Theft
+Threat actors can create look alike websites and chatbots that appear
+genuine, such as banking or shopping portals, to steal your login
+credentials, OTPs, or payment details. They may also use fake photos or
+documents to create false identities.
+How It Works ?
+Slightly altered website URLs, such as extra letters, hyphens, or a different domain
+ending.
+Chatbots or agents asking for OTPs, PINs, or full card numbers.
+Missing HTTPS or unusual design inconsistencies on a familiar site.
+How to Identify ?
+Always type official URLs direc tly or use verified bookmarks,
+rather than clicking links
+Never share OTPs, PINs, or full card details with any chatbot or
+"support agent"
+Check for HTTPS and look closely at the domain name before
+logging in anywhere
+Monitor your bank statements and cr edit report regularly for
+unfamiliar activity.
+How to Stay Safe ?
+7
+
+============================================================
+--- Page 8 ---
+============================================================
+Follow us :
+@IndianCERT @cert_india
+RED FLAGS CHECKLIST
+8
+Watch for these signs of an AI-enabled
+attack:
+Urgent, pressured request for money, credentials, or
+approval
+Slight audio/video inconsistencies in a call or video from
+a "known" person
+Request to bypass normal verification/ approval
+procedures
+Unfamiliar sender domain or slightly altered URL
+Unexpected MFA prompts or OTPs you didn't request
+Requests to disable security software or "verify" via
+unofficial links
+Job/investment offers requiring upfront payment or
+personal financial details
+When in doubt — pause, verify
+independently, and don't act under
+pressure.
+
+============================================================
+--- Page 9 ---
+============================================================
+Follow us :
+@IndianCERT @cert_india
+Online Safety
+Check sender det ails carefully for suspicious or look-alike email
+addresses. 
+Verify links before clicking and avoid opening unexpected attachments. 
+Confirm website authenticity before entering login or financial details. 
+When in doubt, stop and verify before you act.
+Maintain regular backups of important files, stored offline
+or in a secure cloud service
+Keep account recovery information (email/phone)
+updated and secure
+9
+Stay Safe While Using Email 
+& the Internet
+Prepare Before Something 
+Goes Wrong
+Use strong and unique passwords for every account;
+use a password manager to store them securely. 
+Enable Multi-Factor Authentication (MFA) wherever
+available. 
+Never share OTPs, PINs, passwords, or security codes
+with anyone. 
+Use biometric authentication (fingerprint/face
+recognition) as an additional security layer .
+Protect Your Accounts
+
+============================================================
+--- Page 10 ---
+============================================================
+Follow us :
+@IndianCERT @cert_india
+ Keep devices updated
+Regularly update operating systems, applications, browsers,
+and security software to fix known vulnerabilities. 
+Enable automatic updates wherever possible. 
+Install trusted software only
+Use genuine software and install applications only from
+official app stores or trusted sources. 
+Use reliable antivirus or security solutions and keep them
+updated. 
+Secure your devices and accounts
+Use strong passwords or screen locks on all devices. 
+Enable device encryption and security features whenever
+available. 
+Review and remove unnecessary applications and
+permissions. 
+Protect your network connection
+Secure your Wi-Fi with a strong password and change default
+router credentials. 
+Use updated router firmware and secure network settings. 
+Avoid accessing sensitive accounts or sharing confidential
+information over unsecured networks.
+Device Safety
+10
+
+============================================================
+--- Page 11 ---
+============================================================
+Follow us :
+@IndianCERT @cert_india
+        Protect Your Personal Information
+Do not enter personal, financial, health, official, or confidential
+information into public AI tools or unknown online services. 
+Avoid sharing sensitive details such as passwords, OTPs, account
+numbers, identity documents, customer data, or private conversations. 
+Use anonymized or general information when asking AI tools for
+assistance. 
+        Review Before You Share or Act
+Treat AI-generated responses as assistance, not as a final source of
+truth. 
+Verify important information before using it for financial, legal,
+professional, or personal decisions. 
+Be aware that AI tools may produce incorrect, incomplete, or
+misleading information. 
+       Use AI Tools Responsibly
+Use AI to support your work and learning, but maintain human
+judgment and accountability. 
+Do not use AI to create or spread false information, impersonate
+others, or misuse someone’s personal data. 
+Use AI Responsibly
+11
+
+============================================================
+--- Page 12 ---
+============================================================
+Follow us :
+@IndianCERT @cert_india
+       Control App Access & Permissions
+Review permissions granted to AI applications and digital
+assistants. 
+Allow access only when necessary to features such as the
+camera, microphone, contacts, or location. 
+Remove unnecessary permissions and uninstall apps from
+untrusted sources. 
+      Choose Trusted AI Services
+Use AI applications from reputable providers and download
+them only from official app stores. 
+Review privacy settings, terms of use, and data handling
+practices before using AI services. 
+Avoid connecting AI tools to sensitive accounts or files unless
+the security controls are verified.
+Choose Trusted Apps
+12
+
+============================================================
+--- Page 13 ---
+============================================================
+Report Cyber Security 
+Incidents to CERT-In
+@cert_india
+Security Tools
+https://www.csk.gov.in/security-tools.html
+Awareness Booklet
+https://cert-in.org.in/AwarenessBooklets.jsp
+For reporting Cyber Security Incidents to CERT-In:
+Visit website: https://www.cert-in.org.in
+Email: incident@cert-in.org.in
+Toll Free Phone: +91-1800-11-4949 
+Toll Free Fax: +91-1800-11-6969
+https://www.cert-in.org.in/
+Information Desk
+Phone: +91-11-22902657
+Follow us :
+@IndianCERT
+@cert_india
+13
