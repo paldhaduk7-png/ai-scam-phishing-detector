@@ -14,6 +14,8 @@ _EXPORTS = {
     "validate_vector_table": "app.services.rag.vector_store",
     "upload_embeddings": "app.services.rag.vector_store",
     "get_document_count": "app.services.rag.vector_store",
+    "retrieve_documents": "app.services.rag.retriever",
+    "format_retrieved_context": "app.services.rag.retriever",
 }
 
 __all__ = list(_EXPORTS.keys())
