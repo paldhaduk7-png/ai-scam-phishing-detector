@@ -16,7 +16,6 @@ import {
   Moon,
   Home,
   Info,
-  Sparkles,
   Zap,
 } from 'lucide-react';
 import { toast } from 'sonner';
@@ -300,14 +299,8 @@ export default function Login() {
                 <span>ScamShield</span>
               </div>
 
-              {/* Sparkle Tag */}
-              <div className="inline-flex items-center gap-1.5 text-xs font-medium text-blue-100 mt-6 tracking-wide">
-                <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-                <span>AI-Powered Threat Protection</span>
-              </div>
-
               {/* Headline */}
-              <h1 className="text-2xl sm:text-3xl lg:text-[32px] font-extrabold tracking-tight text-white leading-tight mt-3">
+              <h1 className="text-2xl sm:text-3xl lg:text-[32px] font-extrabold tracking-tight text-white leading-tight mt-6">
                 Smart security that protects your digital world.
               </h1>
 

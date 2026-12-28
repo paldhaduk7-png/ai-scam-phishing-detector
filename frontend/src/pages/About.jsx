@@ -17,7 +17,6 @@ import {
   MessageSquare,
   Link as LinkIcon,
   CheckCircle2,
-  Sparkles,
 } from 'lucide-react';
 
 export default function About() {
@@ -95,12 +94,6 @@ export default function About() {
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10 animate-fadeIn">
         {/* Page Header */}
         <div className="border-b border-slate-200/80 dark:border-slate-800/80 pb-6 text-left">
-          <div className="flex items-center gap-2 mb-2">
-            <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-950/60 border border-blue-200/70 dark:border-blue-800/60 px-2.5 py-0.5 rounded-full">
-              <Sparkles className="w-3.5 h-3.5 text-blue-500" />
-              AI Cybersecurity Architecture
-            </span>
-          </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-950 dark:text-white tracking-tight">
             About ScamShield
           </h1>
