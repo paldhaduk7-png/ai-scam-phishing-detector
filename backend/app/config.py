@@ -156,6 +156,9 @@ class Settings:
         # Gemini / RAG Configuration (optional; ML/DL detection works without it)
         self.google_api_key: Optional[str] = (os.getenv("GOOGLE_API_KEY") or "").strip() or None
         self.gemini_model: str = (os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite").strip()
+        self.gemini_embedding_model: str = (
+            os.getenv("GEMINI_EMBEDDING_MODEL") or "models/gemini-embedding-001"
+        ).strip()
         raw_rag_db_url = (os.getenv("RAG_DATABASE_URL") or "").strip().strip("'").strip('"')
         self.rag_database_url: Optional[str] = raw_rag_db_url or None
 

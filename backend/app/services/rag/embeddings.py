@@ -1,9 +1,9 @@
 """
-Embedding Generator for ScamShield's Cybersecurity Knowledge Base.
+Lightweight API-based Embedding Generator for ScamShield RAG.
 
-Converts text chunks produced in Step 5 into normalized 384-dimensional
-float32 vector embeddings using Sentence Transformers
-(`sentence-transformers/all-MiniLM-L6-v2`) on CPU.
+Uses Google Gemini Embeddings (`models/gemini-embedding-001`, 384 dimensions)
+over HTTPS so the backend requires zero PyTorch / Sentence Transformers RAM
+and runs comfortably within Render Free Tier (512 MB).
 """
 
 import json
@@ -14,7 +14,8 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
-from sentence_transformers import SentenceTransformer
+
+from app.config import settings
 
 logger = logging.getLogger("scamshield.rag.embeddings")
 
@@ -25,126 +26,50 @@ DEFAULT_EMBEDDINGS_DIR = _BACKEND_DIR / "knowledge_base" / "embeddings"
 DEFAULT_EMBEDDINGS_FILE = DEFAULT_EMBEDDINGS_DIR / "embeddings.npy"
 DEFAULT_METADATA_FILE = DEFAULT_EMBEDDINGS_DIR / "metadata.json"
 
-# Embedding configuration
-EMBEDDING_MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+EMBEDDING_MODEL_NAME = settings.gemini_embedding_model or "models/gemini-embedding-001"
 DEFAULT_BATCH_SIZE = 32
 DEFAULT_NORMALIZE = True
 EXPECTED_DIMENSION = 384
 EMBEDDING_DTYPE = np.float32
-DEFAULT_DEVICE = "cpu"
 
-# Process-level singleton cache
-_model_lock = threading.Lock()
-_cached_model: Optional[SentenceTransformer] = None
-_cached_model_name: Optional[str] = None
+_client_lock = threading.Lock()
+_cached_client: Optional[Any] = None
+_cached_key: Optional[str] = None
 
 
-def load_embedding_model(
-    model_name: str = EMBEDDING_MODEL_NAME,
-    device: str = DEFAULT_DEVICE,
-) -> SentenceTransformer:
+def load_embedding_model(api_key: Optional[str] = None) -> Any:
     """
-    Loads and caches the SentenceTransformer model once per process.
-
-    Args:
-        model_name: Hugging Face / Sentence Transformers model identifier.
-        device: Execution device (defaults to `'cpu'`).
-
-    Returns:
-        Cached `SentenceTransformer` instance.
+    Returns a cached Google GenAI client using the existing GOOGLE_API_KEY.
+    Zero heavy ML libraries are loaded into RAM.
     """
-    global _cached_model, _cached_model_name
+    global _cached_client, _cached_key
 
-    if _cached_model is not None and _cached_model_name == model_name:
-        return _cached_model
+    resolved_key = api_key if api_key is not None else settings.google_api_key
+    if not resolved_key:
+        raise ValueError("GOOGLE_API_KEY is not configured for Gemini embeddings.")
 
-    with _model_lock:
-        if _cached_model is not None and _cached_model_name == model_name:
-            return _cached_model
+    if _cached_client is not None and _cached_key == resolved_key:
+        return _cached_client
 
-        start = time.perf_counter()
-        logger.info("Loading embedding model '%s' on device='%s'...", model_name, device)
-        try:
-            model = SentenceTransformer(model_name, device=device)
-        except Exception as exc:
-            logger.error("Failed to load embedding model '%s': %s", model_name, exc)
-            raise
+    with _client_lock:
+        if _cached_client is not None and _cached_key == resolved_key:
+            return _cached_client
 
-        _cached_model = model
-        _cached_model_name = model_name
-        elapsed = time.perf_counter() - start
-        dim = (
-            model.get_embedding_dimension()
-            if hasattr(model, "get_embedding_dimension")
-            else model.get_sentence_embedding_dimension()
-        )
-        logger.info(
-            "Embedding model loaded in %.2fs | max_seq_length=%s | dim=%s",
-            elapsed,
-            getattr(model, "max_seq_length", "unknown"),
-            dim,
-        )
-        return _cached_model
+        from google import genai
+
+        client = genai.Client(api_key=resolved_key)
+        _cached_client = client
+        _cached_key = resolved_key
+        logger.info("Initialized Gemini embedding client (model=%s, dim=%d).", EMBEDDING_MODEL_NAME, EXPECTED_DIMENSION)
+        return _cached_client
 
 
-def check_token_lengths(
-    texts: List[str],
-    model: Optional[SentenceTransformer] = None,
-    chunk_ids: Optional[List[str]] = None,
-) -> List[Dict[str, Any]]:
-    """
-    Checks tokenized lengths of texts against the model's `max_seq_length`.
-
-    Returns a list of dicts describing any items that would be truncated.
-    """
-    if not texts:
-        return []
-
-    st_model = model or load_embedding_model()
-    max_seq_length = getattr(st_model, "max_seq_length", None)
-    tokenizer = getattr(st_model, "tokenizer", None)
-
-    if not max_seq_length or tokenizer is None:
-        logger.warning("Tokenizer or max_seq_length unavailable; skipping token-length check.")
-        return []
-
-    truncated: List[Dict[str, Any]] = []
-    encoded = tokenizer(texts, add_special_tokens=True, truncation=False)
-    input_ids_list = encoded.get("input_ids", [])
-
-    for idx, token_ids in enumerate(input_ids_list):
-        token_count = len(token_ids)
-        if token_count > max_seq_length:
-            cid = chunk_ids[idx] if chunk_ids and idx < len(chunk_ids) else f"index_{idx}"
-            info = {
-                "index": idx,
-                "chunk_id": cid,
-                "token_count": token_count,
-                "max_seq_length": max_seq_length,
-            }
-            truncated.append(info)
-            logger.warning(
-                "Chunk would be truncated: chunk_id=%s | tokens=%d > max_seq_length=%d",
-                cid,
-                token_count,
-                max_seq_length,
-            )
-
-    if truncated:
-        logger.warning(
-            "Token-length check: %d/%d text(s) exceed max_seq_length=%d and will be truncated by the model.",
-            len(truncated),
-            len(texts),
-            max_seq_length,
-        )
-    else:
-        logger.info(
-            "Token-length check: all %d text(s) fit within max_seq_length=%d.",
-            len(texts),
-            max_seq_length,
-        )
-
-    return truncated
+def _l2_normalize(vectors: np.ndarray) -> np.ndarray:
+    """L2-normalizes a 2D float32 array row-wise."""
+    norms = np.linalg.norm(vectors, axis=1, keepdims=True)
+    if np.any(norms == 0):
+        raise ValueError("Embeddings contain one or more zero-norm vectors.")
+    return (vectors / norms).astype(EMBEDDING_DTYPE)
 
 
 def _validate_embeddings(vectors: np.ndarray, expected_count: int) -> None:
@@ -174,17 +99,7 @@ def generate_embeddings(
     chunk_ids: Optional[List[str]] = None,
 ) -> np.ndarray:
     """
-    Generates float32 normalized embeddings for a list of texts using batch processing.
-
-    Args:
-        texts: Non-empty text strings to embed.
-        batch_size: Number of texts encoded per batch.
-        normalize_embeddings: Whether to L2-normalize output vectors.
-        model_name: Embedding model identifier.
-        chunk_ids: Optional IDs matching `texts` for truncation logging.
-
-    Returns:
-        NumPy array of shape `(len(texts), 384)` with dtype `float32`.
+    Generates normalized 384-dim float32 embeddings using Gemini Embeddings API.
     """
     if not texts:
         logger.warning("No texts provided to generate_embeddings(); returning empty array.")
@@ -194,28 +109,35 @@ def generate_embeddings(
         if not isinstance(text, str) or not text.strip():
             raise ValueError(f"Empty or invalid text at index {idx}.")
 
-    model = load_embedding_model(model_name=model_name, device=DEFAULT_DEVICE)
-    check_token_lengths(texts, model=model, chunk_ids=chunk_ids)
+    from google.genai import types
 
+    client = load_embedding_model()
     start = time.perf_counter()
-    raw_vectors = model.encode(
-        texts,
-        batch_size=batch_size,
-        normalize_embeddings=normalize_embeddings,
-        convert_to_numpy=True,
-        show_progress_bar=False,
-    )
-    vectors = np.asarray(raw_vectors, dtype=EMBEDDING_DTYPE)
-    elapsed = time.perf_counter() - start
+    all_vecs: List[List[float]] = []
 
+    for start_idx in range(0, len(texts), batch_size):
+        batch = texts[start_idx : start_idx + batch_size]
+        resp = client.models.embed_content(
+            model=model_name,
+            contents=batch,
+            config=types.EmbedContentConfig(output_dimensionality=EXPECTED_DIMENSION),
+        )
+        for emb in resp.embeddings:
+            all_vecs.append(list(emb.values))
+
+    vectors = np.asarray(all_vecs, dtype=EMBEDDING_DTYPE)
+    if normalize_embeddings:
+        vectors = _l2_normalize(vectors)
+
+    elapsed = time.perf_counter() - start
     _validate_embeddings(vectors, expected_count=len(texts))
 
     logger.info(
-        "Generated %d embeddings | dim=%d | dtype=%s | batch_size=%d | normalized=%s | time=%.2fs",
+        "Generated %d Gemini embeddings | model=%s | dim=%d | dtype=%s | normalized=%s | time=%.2fs",
         vectors.shape[0],
+        model_name,
         vectors.shape[1],
         vectors.dtype,
-        batch_size,
         normalize_embeddings,
         elapsed,
     )
@@ -228,11 +150,7 @@ def generate_query_embedding(
     model_name: str = EMBEDDING_MODEL_NAME,
 ) -> np.ndarray:
     """
-    Generates a single normalized float32 embedding for a search query
-    using the same model and settings as document embeddings.
-
-    Returns:
-        1D NumPy array of shape `(384,)` with dtype `float32`.
+    Generates a single normalized 384-dim float32 embedding for a search query.
     """
     if not isinstance(query, str) or not query.strip():
         raise ValueError("Query must be a non-empty string.")
@@ -254,11 +172,8 @@ def build_knowledge_base_embeddings(
     batch_size: int = DEFAULT_BATCH_SIZE,
 ) -> Tuple[np.ndarray, List[Dict[str, Any]], List[Dict[str, Any]]]:
     """
-    Loads chunks from `chunks.json`, generates embeddings in batches,
-    saves `embeddings.npy` and aligned `metadata.json`.
-
-    Returns:
-        Tuple of `(embeddings_array, metadata_records, truncated_chunks)`.
+    Loads chunks from `chunks.json`, generates 384-dim Gemini embeddings,
+    and saves `embeddings.npy` and aligned `metadata.json`.
     """
     src_path = Path(chunks_file) if chunks_file is not None else DEFAULT_CHUNKS_FILE
     emb_path = Path(embeddings_file) if embeddings_file is not None else DEFAULT_EMBEDDINGS_FILE
@@ -271,68 +186,37 @@ def build_knowledge_base_embeddings(
     if not isinstance(chunks, list) or not chunks:
         raise ValueError(f"Chunks file is empty or invalid: {src_path}")
 
-    texts: List[str] = []
-    chunk_ids: List[str] = []
-    for idx, chunk in enumerate(chunks):
-        content = (chunk.get("content") or "").strip()
-        if not content:
-            raise ValueError(f"Chunk at index {idx} has empty content.")
-        texts.append(content)
-        chunk_ids.append(str(chunk.get("chunk_id", f"index_{idx}")))
+    texts = [(chunk.get("content") or "").strip() for chunk in chunks]
+    chunk_ids = [str(chunk.get("chunk_id", f"index_{idx}")) for idx, chunk in enumerate(chunks)]
 
-    logger.info("Total chunks loaded from %s: %d", src_path.name, len(chunks))
-
-    model = load_embedding_model(model_name=EMBEDDING_MODEL_NAME, device=DEFAULT_DEVICE)
-    truncated = check_token_lengths(texts, model=model, chunk_ids=chunk_ids)
-
-    start = time.perf_counter()
-    raw_vectors = model.encode(
+    embeddings = generate_embeddings(
         texts,
         batch_size=batch_size,
         normalize_embeddings=DEFAULT_NORMALIZE,
-        convert_to_numpy=True,
-        show_progress_bar=False,
+        model_name=EMBEDDING_MODEL_NAME,
+        chunk_ids=chunk_ids,
     )
-    embeddings = np.asarray(raw_vectors, dtype=EMBEDDING_DTYPE)
-    elapsed = time.perf_counter() - start
 
-    _validate_embeddings(embeddings, expected_count=len(chunks))
-
-    metadata_records: List[Dict[str, Any]] = []
-    for vector_index, chunk in enumerate(chunks):
-        metadata_records.append(
-            {
-                "vector_index": vector_index,
-                "chunk_id": chunk["chunk_id"],
-                "content": chunk["content"],
-                "source": chunk["source"],
-                "source_url": chunk.get("source_url"),
-                "page_number": chunk.get("page_number"),
-                "embedding_model": EMBEDDING_MODEL_NAME,
-            }
-        )
+    metadata_records: List[Dict[str, Any]] = [
+        {
+            "vector_index": vector_index,
+            "chunk_id": chunk["chunk_id"],
+            "content": chunk["content"],
+            "source": chunk["source"],
+            "source_url": chunk.get("source_url"),
+            "page_number": chunk.get("page_number"),
+            "embedding_model": EMBEDDING_MODEL_NAME,
+        }
+        for vector_index, chunk in enumerate(chunks)
+    ]
 
     emb_path.parent.mkdir(parents=True, exist_ok=True)
     meta_path.parent.mkdir(parents=True, exist_ok=True)
     np.save(emb_path, embeddings)
-    meta_path.write_text(
-        json.dumps(metadata_records, indent=2, ensure_ascii=False),
-        encoding="utf-8",
-    )
+    meta_path.write_text(json.dumps(metadata_records, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    logger.info(
-        "Embedding pipeline complete | chunks=%d | embeddings=%d | dim=%d | dtype=%s | truncated=%d | time=%.2fs",
-        len(chunks),
-        embeddings.shape[0],
-        embeddings.shape[1],
-        embeddings.dtype,
-        len(truncated),
-        elapsed,
-    )
-    logger.info("Saved embeddings to: %s", emb_path)
-    logger.info("Saved metadata to: %s", meta_path)
-
-    return embeddings, metadata_records, truncated
+    logger.info("Saved %d Gemini embeddings to %s and %s.", len(chunks), emb_path, meta_path)
+    return embeddings, metadata_records, []
 
 
 if __name__ == "__main__":
