@@ -77,3 +77,6 @@ dl/data/processed/*
 *.sw?
 .DS_Store
 Thumbs.db
+
+# Generated RAG embeddings (stored in Supabase pgvector)
+backend/knowledge_base/embeddings/
