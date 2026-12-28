@@ -1,0 +1,866 @@
+[
+  {
+    "chunk_id": "ai_phishing_guide_p001_c000_d0a9d1fb",
+    "content": "ORGANISED BY\nAI AWARENESS GUIDE\nINDIAN COMPUTER EMERGENCY  \nRESPONSE TEAM\nNATIONAL CYBER SECURITY\nAWARENESS MONTH  \n (OCTOBER 2026)\nFollow us :\n@IndianCERT @cert_india\nBUILD A CUL TURE OF CYBER HYGIENE\n#CyberHygieneOurCulture",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 1,
+    "character_count": 225
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p002_c000_f646c0e2",
+    "content": "Table of Contents\nPreface\nAI-enhanced phishing & social engineering\nVoice & video deepfakes (vishing)\nAI-assisted malware & automated attacks\nF ake Websites & Identity Theft\nRed flags checklist\nOnline safety\nDevice safety\nUse AI responsibly \n Choose Trusted Apps\nReport cyber security incidents to CERT-In\n3\nFollow us :\n@IndianCERT @cert_india\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 2,
+    "character_count": 369
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p003_c000_29607709",
+    "content": "Preface\nArtificial Intelligence (AI) is transforming the way we live, work, and\ncommunicate. It enables innovation, improves productivity, and\nhelps solve complex problems across different sectors. However,\nthe same technology is also being misused by threat actors to\ncreate more advanced and convincing cyber threats. \nAI is making digital threats more difficult to identify because\nattackers can now create highly realistic emails, messages, audio,\nvideos, and websites. Traditional warning signs, such as poor\ngrammar, unusual formatting, or obvious mistakes, may no longer\nbe reliable indicators. Verification and responsible digital practices\nhave become more important than ever.\nAI tools and smart devices we use every day can introduce new\nprivacy and security risks if they are not used carefully. Sharing\npersonal or confidential information with untrusted AI applications,\ngranting unnecessary permissions, or relying on AI generated",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 3,
+    "character_count": 945
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p003_c001_082119e7",
+    "content": "privacy and security risks if they are not used carefully. Sharing\npersonal or confidential information with untrusted AI applications,\ngranting unnecessary permissions, or relying on AI generated\ninformation without verification may expose individuals and\norganizations to security risks.\nThis booklet by Indian Computer Emergency Response Team (CERT-\nIn) on “AI Cyber Awareness” is designed for everyday citizens,\nemployees, and digital users, not only cybersecurity professionals.\nIt explains how AI is changing the digital threat landscape and\nprovides simple, practical steps that everyone can follow to protect\npersonal information, devices, and online identity.\n3\nFollow us :\n@IndianCERT @cert_india",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 3,
+    "character_count": 706
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p004_c000_26489ba6",
+    "content": "Follow us :\n@IndianCERT @cert_india\nAI-ENHANCED PHISHING & SOCIAL ENGINEERING\nThreat actors now send emails and texts that look real and error free.\nThey use details about you, such as your job, services you use, or recent\nactivities, to make messages feel personal. Since these messages are\nwell written, they can be much harder to spot.\nHow It Works ?\nThe message feels highly specific to you but arrives unexpectedly.\nIt uses an urgent or threatening tone and demands immediate action.\nIt asks you to click a link, verify an account, reset a password, or make a\npayment.\nThe sender’s address looks almost right, but not quite.\nHow to Identify ?\nDo not click links in unsolicited m essages. Go directly to the\nofficial website or app instead.\nVerify requests through a separate, trusted contact channel, such\nas an official phone number or app.\nNever enter credentials or OTPs on a page reached through a\nmessage link.\nReport and delete suspicious messages, then block the sender .",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 4,
+    "character_count": 983
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p004_c001_51b34f46",
+    "content": "as an official phone number or app.\nNever enter credentials or OTPs on a page reached through a\nmessage link.\nReport and delete suspicious messages, then block the sender .\nHow to Stay Safe ?\n4",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 4,
+    "character_count": 193
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p005_c000_f9b7f235",
+    "content": "Follow us :\n@IndianCERT @cert_india\nVOICE & VIDEO DEEPFAKES (VISHING)\nThreat actors can clone voices or create fake videos that look and\nsound real. They may pose as family, colleagues, or officials to pressure\nyou into sharing sensitive information, sending money, or acting quickly.\nHow It Works ?\nUnusual urgency, panic, or requests for secrecy, such as don’t tell\nanyone.\nA slightly off tone, pacing, background noise, or audio quality.\nRequests to bypass normal verification or approval processes.\nRequests for payment via gift cards, cryptocurrency, or wire transfer .\nHow to Identify ?\nHang up and call the p erson back using their known, saved\nnumber .\nSet a family or workplace safe word to verify identity in\nemergencies.\nNever authorize payments based on a call or video alone. Confirm\nin writing through a separate channel.\nPause before reacting. Threat actors rely on panic to cloud your\njudgment.\nHow to Stay Safe ?\n5",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 5,
+    "character_count": 931
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p006_c000_f25c47db",
+    "content": "Follow us :\n@IndianCERT @cert_india\nAI-ASSISTED MALWARE & AUTOMATED ATTACKS\nThreat actors use AI tools to create or hide malicious code, test stolen\npasswords across multiple sites, and identify systems that need\nupdates. This makes attacks faster and more widespread.\nHow It Works ?\nUnexpected login alerts, password reset emails, or MFA prompts you\ndidn't request\nUnfamiliar devices or sessions listed in your account activity\nAntivirus warnings, pop-ups, or unusually slow device performance\nFiles, settings, or browser extensions you don't recognize\nHow to Identify ?\nUse a unique, strong password for every account. \nEnable multi factor authentication (MFA) on all important\naccounts.\nKeep antivirus software, systems, and apps up to date.\nAct immediately on unexpected login or MFA alerts.\nHow to Stay Safe ?\n6",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 6,
+    "character_count": 816
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p007_c000_ba4af0cc",
+    "content": "Follow us :\n@IndianCERT @cert_india\nFake Websites & Identity Theft\nThreat actors can create look alike websites and chatbots that appear\ngenuine, such as banking or shopping portals, to steal your login\ncredentials, OTPs, or payment details. They may also use fake photos or\ndocuments to create false identities.\nHow It Works ?\nSlightly altered website URLs, such as extra letters, hyphens, or a different domain\nending.\nChatbots or agents asking for OTPs, PINs, or full card numbers.\nMissing HTTPS or unusual design inconsistencies on a familiar site.\nHow to Identify ?\nAlways type official URLs direc tly or use verified bookmarks,\nrather than clicking links\nNever share OTPs, PINs, or full card details with any chatbot or\n\"support agent\"\nCheck for HTTPS and look closely at the domain name before\nlogging in anywhere\nMonitor your bank statements and cr edit report regularly for\nunfamiliar activity.\nHow to Stay Safe ?\n7",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 7,
+    "character_count": 924
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p008_c000_843d78e3",
+    "content": "Follow us :\n@IndianCERT @cert_india\nRED FLAGS CHECKLIST\n8\nWatch for these signs of an AI-enabled\nattack:\nUrgent, pressured request for money, credentials, or\napproval\nSlight audio/video inconsistencies in a call or video from\na \"known\" person\nRequest to bypass normal verification/ approval\nprocedures\nUnfamiliar sender domain or slightly altered URL\nUnexpected MFA prompts or OTPs you didn't request\nRequests to disable security software or \"verify\" via\nunofficial links\nJob/investment offers requiring upfront payment or\npersonal financial details\nWhen in doubt — pause, verify\nindependently, and don't act under\npressure.",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 8,
+    "character_count": 624
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p009_c000_cb7d440b",
+    "content": "Follow us :\n@IndianCERT @cert_india\nOnline Safety\nCheck sender det ails carefully for suspicious or look-alike email\naddresses. \nVerify links before clicking and avoid opening unexpected attachments. \nConfirm website authenticity before entering login or financial details. \nWhen in doubt, stop and verify before you act.\nMaintain regular backups of important files, stored offline\nor in a secure cloud service\nKeep account recovery information (email/phone)\nupdated and secure\n9\nStay Safe While Using Email \n& the Internet\nPrepare Before Something \nGoes Wrong\nUse strong and unique passwords for every account;\nuse a password manager to store them securely. \nEnable Multi-Factor Authentication (MFA) wherever\navailable. \nNever share OTPs, PINs, passwords, or security codes\nwith anyone. \nUse biometric authentication (fingerprint/face\nrecognition) as an additional security layer .\nProtect Your Accounts",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 9,
+    "character_count": 904
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p010_c000_5f0e0193",
+    "content": "Follow us :\n@IndianCERT @cert_india\n Keep devices updated\nRegularly update operating systems, applications, browsers,\nand security software to fix known vulnerabilities. \nEnable automatic updates wherever possible. \nInstall trusted software only\nUse genuine software and install applications only from\nofficial app stores or trusted sources. \nUse reliable antivirus or security solutions and keep them\nupdated. \nSecure your devices and accounts\nUse strong passwords or screen locks on all devices. \nEnable device encryption and security features whenever\navailable. \nReview and remove unnecessary applications and\npermissions. \nProtect your network connection\nSecure your Wi-Fi with a strong password and change default\nrouter credentials. \nUse updated router firmware and secure network settings. \nAvoid accessing sensitive accounts or sharing confidential\ninformation over unsecured networks.\nDevice Safety\n10",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 10,
+    "character_count": 911
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p011_c000_6f38fa4a",
+    "content": "Follow us :\n@IndianCERT @cert_india\n        Protect Your Personal Information\nDo not enter personal, financial, health, official, or confidential\ninformation into public AI tools or unknown online services. \nAvoid sharing sensitive details such as passwords, OTPs, account\nnumbers, identity documents, customer data, or private conversations. \nUse anonymized or general information when asking AI tools for\nassistance. \n        Review Before You Share or Act\nTreat AI-generated responses as assistance, not as a final source of\ntruth. \nVerify important information before using it for financial, legal,\nprofessional, or personal decisions. \nBe aware that AI tools may produce incorrect, incomplete, or\nmisleading information. \n       Use AI Tools Responsibly\nUse AI to support your work and learning, but maintain human\njudgment and accountability. \nDo not use AI to create or spread false information, impersonate\nothers, or misuse someone’s personal data. \nUse AI Responsibly\n11",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 11,
+    "character_count": 980
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p012_c000_78033cad",
+    "content": "Follow us :\n@IndianCERT @cert_india\n       Control App Access & Permissions\nReview permissions granted to AI applications and digital\nassistants. \nAllow access only when necessary to features such as the\ncamera, microphone, contacts, or location. \nRemove unnecessary permissions and uninstall apps from\nuntrusted sources. \n      Choose Trusted AI Services\nUse AI applications from reputable providers and download\nthem only from official app stores. \nReview privacy settings, terms of use, and data handling\npractices before using AI services. \nAvoid connecting AI tools to sensitive accounts or files unless\nthe security controls are verified.\nChoose Trusted Apps\n12",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 12,
+    "character_count": 667
+  },
+  {
+    "chunk_id": "ai_phishing_guide_p013_c000_b782cb34",
+    "content": "Report Cyber Security \nIncidents to CERT-In\n@cert_india\nSecurity Tools\nhttps://www.csk.gov.in/security-tools.html\nAwareness Booklet\nhttps://cert-in.org.in/AwarenessBooklets.jsp\nFor reporting Cyber Security Incidents to CERT-In:\nVisit website: https://www.cert-in.org.in\nEmail: incident@cert-in.org.in\nToll Free Phone: +91-1800-11-4949 \nToll Free Fax: +91-1800-11-6969\nhttps://www.cert-in.org.in/\nInformation Desk\nPhone: +91-11-22902657\nFollow us :\n@IndianCERT\n@cert_india\n13",
+    "source": "ai_phishing_guide.pdf",
+    "source_url": "https://cert-in.org.in/PDF/AI_booklet.pdf",
+    "page_number": 13,
+    "character_count": 474
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p001_c000_da3b548d",
+    "content": "For Digital Nagriks & Digital\nEnterprises \nDIGITAL SAFETY\nCOMPASS\nHANDBOOK  \nIndian Computer Emergency \nResponse Team \n[CERT-In]\nBy\n On the occasion of \nSafer Internet Day\n11th Feb 2025\nSecurity is\nour first\npriority",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 1,
+    "character_count": 216
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p002_c000_e9c046b7",
+    "content": "14\n15\n16\n17\n18\nTable of Contents\n19\n11\n12\n13\nPreface\nPhishing Website Scams\nDigital Arrest\nPackage Fraud \nCash-on-Delivery (CoD) Scams\nBanking App Frauds\nPhone Scams\nFake Job Proposals\nEmotional Manipulation\nLottery and Prize Frauds\nFake Technical Assistance \nOnline Payment Scams\nFake Charity Appeal\nFraudulent Loan App Scam\nFake Trading Apps\nAwareness Materials\nContact Us\n03\n04\n05\n06\n07\n08\n09\n10\nC E R T - I n ’ sC E R T - I n ’ sC E R T - I n ’ s\nDigital Safety\nCompass\nHandbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 2,
+    "character_count": 482
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p003_c000_bd9ead6e",
+    "content": "PREFACE\nThe Indian Computer Emergency Response Team (CERT-In)\nis a Government Organization under the Ministry of\nElectronics and Information Technology (MeitY), Gov ernment\nof India established with the objective of securing  Indian\ncyber space. CERT-In provides Incident Prevention a nd\nResponse services as well as Security Quality Manag ement\nServices.\nCERT-In has been designated to serve as the nationa l\nagency for incident response under Section 70B of t he\nInformation Technology Act, 2000 (Amendment 2008). As\npart of services of CERT-In, for the creation of aw areness in\nthe area of cybersecurity as well as training/upgra ding the\ntechnical know-how of various stakeholders, CERT-In  is\nobserving the Safer Internet Day on 11th February, 2025.\nThis Digital Safety Compass Handbook for Digital Na griks\nand Digital Enterprises is released as a part of CE RT-In's\nawareness initiatives to educate the users on the b est\npractices that need to be followed for using the in ternet in a",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 3,
+    "character_count": 993
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p003_c001_bdd449b8",
+    "content": "and Digital Enterprises is released as a part of CE RT-In's\nawareness initiatives to educate the users on the b est\npractices that need to be followed for using the in ternet in a\nsafe and secure manner.\nEnhancing \nCyber Security\n in  India\n03\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 3,
+    "character_count": 285
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p004_c000_dc7f0cce",
+    "content": "Safety Practices\nPHISHING\nWEBSITE SCAMS\nScammers create fake websites and steal personal information such\nas banking details, card details, personal information.\nBe cautious while clicking on links &\nattachments in emails received from\nstrangers. \nNever share sensitive details like\npasswords or PINs via email or text.\nWatch for poor grammar or spelling\nmistakes, which can be signs of phishing.\nUse unique, complex passwords for each\naccount.\nExpand and verify shortened URLs before\nclicking on them.\nDon't bite \nthe \nphishing\nbait\nHow Attacks Work\nScammer sends\nfake email.\nEmail arrives in\ninbox with a link .\nVictim click on\nthe link.\nFake website asks\nsensitive information.\nVictim's enters\nthe information.\nUnauthorized access\nand data misuse.\n04\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 4,
+    "character_count": 795
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p005_c000_7391f2c4",
+    "content": "Initial Contact\nThe Accusation\nScare Tactics and Urgency\nScammers impersonate authorities by sending urgent messages\nabout legal actions via texts, calls, and social media apps.  \nTargets are falsely accused of carrying out illegal activity, and\nthey are threatened using legal jargon and fake case numbers.\nScammers pressure victims to act fast by threatening arrest or\nfines. If questioned, they behave aggressive and make harsher\nthreats to scare the victim into complying.\nVictims get messages/calls claiming that they're under\ninvestigation for doing illegal activities.\nDIGITAL\nARREST\nBeware of fake\nofficial calls. Stay\ncalm, don't panic.\nGovernment agencies\ndo not use WhatsApp\nand Skype for official\ncommunication.\nLegitimate law\nenforcement never asks\nfor payment details.\nS\nA\nF\nE\nG\nU\nA\nR\nD\nS\n05\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 5,
+    "character_count": 847
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p006_c000_f64fcd88",
+    "content": "Scammers claim your package\nwas seized for illegal items like\ndrugs or prohibited items. Ignore\nsuch calls, emails, or messages.\nPackage \nFraud \nSEIZED\nSEIZED\nSEIZED\nScammers\npretend to be\ndelivery\nworkers/\nCustomer care\nexecutives to\ntrick people.\nThey tell\nvictims that\ntheir package\nhas illegal\nitems and\nmake them\nscared.\nThe call is\npassed to fake\nLaw\nenforcement\nofficers to\ncreate a fake\nthreat.\nVictims are\nthreatened to\npay money to\navoid arrest\nand\nreputational\ndamage.\n     Safety Practices\nBeware of unsolicited calls or messages.\nVerify claims with official sources.\nDo not transfer money under pressure\nNever share sensitive personal information.\nResist threats and urgency tactics.\n06\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 6,
+    "character_count": 741
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p007_c000_7e30eeb4",
+    "content": "Stay alert, stay safe!\nScammers send\nfake or low-quality\nproducts after\ncollecting cash.\nThey may send\nrandom packages,\nexpecting you to pay\nwithout questioning.\nRestrictions on\nchecking parcels\nbeforehand help\nscammers deceive\nbuyers.\nCASH-ON-DELIVERY\n(COD) SCAMS\nResearch sellers and their reviews\nbefore buying. Use trusted websites\nto avoid fake sellers.\nStay aware of what you’ve ordered. If\na package arrives unexpectedly,\ndon’t accept it.\nIf you didn’t order it, say no! Don’t feel\npressurized to pay.\ncheck for secure online payment\noptions with buyer protection .\n07\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 7,
+    "character_count": 617
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p008_c000_a0047259",
+    "content": "BANKING  APP \nFRAUDS\nScammers trick users into installing fake banking apps to steal\ncredentials and empty their accounts.\nVictims receive\nan SMS or\nWhatsApp\nmessage about\na security issue.\nA fake banking\napp (.apk file)\nis sent for\ninstallation.\nThe app\nmimics a bank\nlogin to steal\ncredentials and\nOTPs.\nAttackers\nintercept OTPs\nto access and\ndrain bank\naccounts.\nProtect Yourself\nAvoid downloading\napps from unknown\nsources and third\nparty platforms.\nBanks never ask to\ndownload any apk\nfile/app through social\nmedia platforms.\nNever share otp,\nbanking\ncredentials with\nanyone.\n 08\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 8,
+    "character_count": 626
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p009_c000_069084b7",
+    "content": "Unknown\nTries to steal your personal or\nfinancial details by asking directly.\nTricks you into downloading\nharmful software or giving remote\naccess to your device.\nFalsely claims your bank or online\naccounts are hacked to make you\npanic.\nPHONE SCAMS\nVictims receive calls claiming to be from\ntelecom regulators/banks/service\nproviders stating there’s an issue with\ntheir service and scammers ask to install\napp or click links for remote access. \nIf in doubt, contact\nthe organization\ndirectly using official\nchannels.\nBlock scam numbers\nimmediately to\nprevent repeat calls\nand stay safe.\nNever share\npersonal, financial, or\nlogin details over the\nphone.\nStay Alert, Stay Secure\n09\nPAUSE AND THINK\nthe caller is likely to\nbe a scam\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 9,
+    "character_count": 771
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p010_c000_57f905cf",
+    "content": "Red Flags in Job Offers\nFAKE\nJOB\nPROPOSALS\nUnexpected contact from a\nrecruiter via text or encrypted\nplatforms.\nPromises of high income with\nminimal effort from home.\nRapid hiring with no interviews\nor qualifications discussed.\nAsked to pay a fee or top up\nan account to start tasks.\nTasks involve money transfers,\npurchases, or package\nhandling.\nVerify job offers carefully, even\non trusted platforms.\nGenuine employers don't ask\nfor upfront payments or fees.\nAvoid sharing personal or\nbanking details with unverified\nrecruiters.\nBe cautious of pressure tactics\nand rushed offers.\n     Safety Practices\nScammers promise\nfake high-paying jobs\nwith little effort,\naiming to steal your\nmoney and identity.\n10\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 10,
+    "character_count": 748
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p011_c000_312191e1",
+    "content": "BE CAUTIOUS\nUrgency & Scarcity\nAttackers use urgent offers\nor emergencies to pressure\nquick decisions.\nConfusion &\nComplexity\nScammers create\nfake emergencies to\nrush decisions.\nAuthority & Trust\nAttackers impersonate trusted\n figures to manipulate victims.\nFear & Intimidation\nThreats of legal\naction or account\nsuspension pressure\nvictims to act quickly.\nHope & Excitement\nScammers lure victims\nwith fake rewards, job\noffers, or emotional bonds.\nEmotional manipulation scams use fake profiles to exploit victims for\nmoney. \nEMOTIONAL\nMANIPULATION\nAvoid sharing personal details with\nunfamiliar individuals. \nRemain cautious regarding\nunsolicited messages. \nConduct thorough research prior to\ncommitting to any financial\ndecisions. \nAlways inquire for clarification when\nuncertain. \n 11\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 11,
+    "character_count": 829
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p012_c000_8763ebae",
+    "content": "Be Alert\nSome scammers might try to\ntrick you by claiming you've won\na contest in order to steal your\nmoney or personal information.\nThey often request advance\npayments for things like fees or\ntaxes to supposedly release your\nprize.\nVictims, hoping to receive\nsomething special, may send\nmoney or share their information,\nonly to find that no prize ever\narrives, exposing the scam for\nwhat it is.\nLOTTERY AND PRIZE\nFRAUDS\nAvoid clicking on\nshortened links.\nStick to websites starting\nwith https://. \nAlways verify authenticity\nbefore responding.\nNever pay an advance fee to claim\ncompetition prizes. \n 12\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 12,
+    "character_count": 646
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p013_c000_da8fe1aa",
+    "content": "Beware of calls, emails, or pop-ups claiming your computer has\nissues. Scammers often pose as trusted companies to create fear.\n Useful Techniques\nFAKE \nTECHNICAL\nASSISTANCE \nHang up if someone claims\nyour computer has a\nproblem; scammers often\nuse fake caller IDs.\nAvoid calling numbers or\nclicking links in pop-ups\nwarning of system issues.\nContact your security\nsoftware provider directly\nusing official contact\ndetails.\nSeek help only from\nverified cybersecurity\nprofessionals.\nNever share passwords or\ngrant remote access to\nunverified contacts.Direct to fake\nwebsites for\nsensitive info.\nRequest remote\naccess.\nEnrolls in Fake\nPrograms.\nInstall malware for\npassword access.\nDemand credit\ncard info for scams.\nTry to sell worthless\nservice/software.\n13\nScammer’s Tactics\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 13,
+    "character_count": 817
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p014_c000_f3002240",
+    "content": "Has a stranger ‘accidentally’ sent you money on a payment app?\nBeware — it might be an online payment app scam.\nONLINE PAYMENT\nSCAMS\nImpersonation \n E-Commerce\nLottery or jackpot \nCustomer support\nWays used by Scammers\nLucrative investments \n Safety Practices\nVerify urgent payment requests through direct\ncommunication or unique personal questions.\nYou don't need a UPI PIN or OTP to receive\nmoney.\nBe cautious of offers that seem too good to be\ntrue.\nMonitor financial statements regularly for\nunauthorized activity.\n 14\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 14,
+    "character_count": 564
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p015_c000_73669aba",
+    "content": "FAKE CHARITY APPEAL\nDo’s Dont’s\nCharity scammers pretend to be from real charities and\ncontact people by phone, email, social media, or in\nperson. They create fake websites and materials to look\ntrustworthy. \nAsk questions about the\ncharity’s mission and\nspending.\nDonate securely through\nofficial platforms.\nMost legitimate charity\norganisation websites\nuse .org rather than\n.com.\nBe cautious of urgent or\nemotional appeals.\nDon’t send cash or gift\ncards.\nDon’t trust links from\nrandom emails or\nmessages.\nDon’t share personal\nor financial details\nwith strangers.\nDon’t rush into\ndonating without\nproper verification.\n15\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 15,
+    "character_count": 663
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p016_c000_5cc72102",
+    "content": "Safety Practices\nLegitimate lenders don’t request upfront fees. Avoid those demanding\npayment before loan disbursement. \n Be cautious of unsolicited loan offers promising guaranteed approval\nwithout credit checks. \nCarefully scrutinize interest rates and terms; if they seem too good to\nbe true, they likely are. \nMake sure the app has a Reserve Bank of India's (RBI's) \n      mobile-only Non-Banking Financial Company (NBFC) license to \n      give loans.\n 16\nFake loan app scams target individuals in financial need and distress.\nScammers pose as legitimate lenders, offering quick loans with little or\nno paperwork. \nFRAUDULENT LOAN\nAPP SCAM\nScammers target\nvulnerable people via fake\nwebsites, ads, or emails.\n Once victims show interest,\nfraudsters ask for advance\nfees, or bank access and\nmakes the victim to install\nmalicious apps.\nVictims are lured into\nhigh-interest loans,\nmaking repayment\nnearly impossible.\nScammers extort money\nby manipulating photos\nand threatening victims.",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 16,
+    "character_count": 987
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p016_c001_f4bf38fe",
+    "content": "makes the victim to install\nmalicious apps.\nVictims are lured into\nhigh-interest loans,\nmaking repayment\nnearly impossible.\nScammers extort money\nby manipulating photos\nand threatening victims.\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 16,
+    "character_count": 235
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p017_c000_359f64a5",
+    "content": "Safety Tactics\n17\nFAKE TRADING \nAPPS\nThe fraudulent trading app scam involves\ncreating deceptive apps to trick investors,\npromising high returns with low risk to lure you\ninto investing.\nScammers try\nto contact\nvictims \nthrough social\nmedia and\nestablish trust.\nAfter gaining\ntrust, scammers\noffer a fake\ntrading app as a\nprofitable\ninvestment.\nThe app falsely\nshows rising\ninvestments,\nmisleading\nvictims into\ninvesting more.\nScammers\nimpose hidden\nfees when\nvictims withdraw\nfunds, hindering\ntheir recovery\nefforts.\nEnsure your broker is SEBI-\nregistered. Verify on SEBI’s\nofficial website.\nUse the official app or\nwebsite of a registered\nbroker for fund transfers.\nSome influencers may\npromote fake investments.\nResearch before trusting\ntheir advice.\nAvoid transferring money to\npersonal accounts; always\nuse the official app or\nwebsite of a registered\nbroker.\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 17,
+    "character_count": 905
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p018_c000_a9ce1543",
+    "content": "Check CERT-In's latest\nadvisories at:\nhttps://www.cert-\nin.org.in/s2cMainServlet?\npageid=PUBADVLIST \nCheck CERT-In's latest\nvulnerabilities notes at:\nhttps://www.cert-\nin.org.in/s2cMainServle\nt?pageid=VLNLIST \nGuidelines for Secure Application Design, Development,\nImplementation & Operations:\nhttps://www.cert-in.org.in/PDF/\nApplication_Security_Guidelines.pdf \nAwareness Booklets:\nhttps://www.cert-in.org.in/AwarenessBooklets.jsp\nGuidelines on Information Security Practices for\nGovernment Entities:\nhttps://www.cert-in.org.in/PDF/guidelinesgovtentities.pdf\nTechnical Guidelines on SOFTWARE BILL OF MATERIALS\n(SBOM):\nhttps://www.cert-in.org.in/PDF/SBOM_Guidelines.pdf\n18\nSecurity Tools\nhttps://www.csk.gov.in/security-tools.html\nAWARENESS MATERIALS\ncsk@cert-in.org.in\nAnnouncements\nhttps://www.csk.gov.in/announcements/index.html\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 18,
+    "character_count": 873
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p019_c000_7ab058c6",
+    "content": "Information Desk\nPhone: +91-11-24368551\nFax: +91-11-24368546\n24X7 Incident Response Help Desk\n +91-11-24368572\nToll Free Phone: +91-1800-11-4949  \nToll Free Fax: +91-1800-11-6969\nTraining/Awareness\nTel: +91-11-22902600 Ext: 1012\nIndian Computer Emergency Response Team\nGovernment of India, Ministry of Electronics and\nInformation Technology, \nElectronics Niketan, 6, CGO Complex, Lodhi Road,\nNew Delhi-110003\nhttps://www.cert-in.org.in https://www.csk.gov.in\n@cert_india\nFOLLOW US ON\n@IndianCERT\nFOR REPORTING CYBER\nSECURITY INCIDENTS TO 24/7\nINCIDENT RESPONSE HELP\nDESK\nincident@cert-in.org.in\nFOR QUERIES RELATED TO\nBOTNET CLEANING\nINITIATIVE\ncsk@cert-in.org.in\nFOR INDUSTRY &\nACADEMIA\nCOLLABORATION\ncollaboration@cert-in.org.in\nFOR REPORTING CYBER\nSECURITY VULNERABILITIES\nvdisclose@cert-in.org.in\nCERT-IN \nINFORMATION DESK\ninfo@cert-in.org.in\nsubscribe@cert-in.org.in\nadvisory@cert-in.org.in \nFOR TRAININGS/\nAWARENESS PROGRAMMES\ntraining@cert-in.org.in\nFor Reporting Cyber Fraud &\nCrime to I4C:",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 19,
+    "character_count": 998
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p019_c001_5f0fa12c",
+    "content": "CERT-IN \nINFORMATION DESK\ninfo@cert-in.org.in\nsubscribe@cert-in.org.in\nadvisory@cert-in.org.in \nFOR TRAININGS/\nAWARENESS PROGRAMMES\ntraining@cert-in.org.in\nFor Reporting Cyber Fraud &\nCrime to I4C:\nhttps://www.cybercrime.gov.in/\nor call 1930\n19\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 19,
+    "character_count": 286
+  },
+  {
+    "chunk_id": "rbi_beware_p002_c000_9690bf6f",
+    "content": "Office of RBI Ombudsman \n                                                                                https://cms.rbi.org.in/",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 2,
+    "character_count": 128
+  },
+  {
+    "chunk_id": "rbi_beware_p003_c000_8e09ed14",
+    "content": "Office of RBI Ombudsman \n                                                                                https://cms.rbi.org.in/  \n \n \n \n \n \nTable of Contents \n \n Subject Page No. \n Preface  1 \n Part A  -  Modus Operandi and Precautions to be taken against Fraudulent Transactions - Banks 2 \n1 Phishing links 3 \n2 Vishing calls 4 \n3 Frauds using online sales platforms 5 \n4 Frauds due to the use of unknown / unverified mobile apps 6 \n5 ATM card skimming 7 \n6 Frauds using screen sharing app / Remote access 8 \n7 SIM swap / SIM cloning 9 \n8 Frauds by compromising credentials through search engines 10 \n9 Scam through QR code scan 11 \n10 Impersonation on  social media 12 \n11 Juice jacking 13 \n12 Lottery frauds 14 \n13 Online job frauds 15 \n14 Money mules 16 \n Part B  - Modus Operandi and Precautions to be taken against Fraudulent Transactions - NBFCs 17 \n1 Fake advertisements for grant of loans  18 \n2 SMS / Email / Instant Messaging / Call scam 19 \n3 OTP based frauds 20",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 3,
+    "character_count": 975
+  },
+  {
+    "chunk_id": "rbi_beware_p003_c001_d9ebd06e",
+    "content": "1 Fake advertisements for grant of loans  18 \n2 SMS / Email / Instant Messaging / Call scam 19 \n3 OTP based frauds 20 \n4 Fake loan websites / App frauds 21 \n5 Money circulation / Ponzi / Multi-Level Marketing (MLM) scheme frauds 22 \n6 Loans with forged documents 23 \n Part C - General precautions to be taken for financial transactions 24 \n Glossary 32",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 3,
+    "character_count": 352
+  },
+  {
+    "chunk_id": "rbi_beware_p004_c000_224f80f9",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n1 \n \n \n \n \nPreface \n \nThere has been a surge in usage of digital modes of payment in the recent years. This gained \nfurther momentum during the  Covid-19 induced lockdowns. While enhancing customer \nconvenience, it also furthered the national objective of financial inclusion. However, as the \nspeed and ease of doing financial transactions has improved, the number of frauds reported \nin retail financial transactions have also gone up. Fraudsters have been using innovative \nmethods to defraud the common and gullible peopl e of their hard-earned money, especially \nthe new entrants in the use of digital platforms who are not entirely familiar with the techno-\nfinancial eco-system. \n \nThis booklet has been compiled from various incidents of fraud s reported as also from \ncomplaints received at the offices of RBI Ombudsmen to provide  maximum practical",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 4,
+    "character_count": 994
+  },
+  {
+    "chunk_id": "rbi_beware_p004_c001_2007f306",
+    "content": "financial eco-system. \n \nThis booklet has been compiled from various incidents of fraud s reported as also from \ncomplaints received at the offices of RBI Ombudsmen to provide  maximum practical \ninformation of value, especially to those who are inexperienced , or not so experienced, in \ndigital and electronic modes of financial transactions. Th e booklet is intended to create \nawareness among the members of public about the modus operandi adopted by fraudsters to \ndefraud and mislead them, while also informing them about the precautions to be taken while \ncarrying out financial transactions. It emphasizes the need for keeping one's personal \ninformation, particularly the financial information, confidential at all times, be-ware of unknown \ncalls / emails / messages, practicing due diligence while performing financial transactions and \nchanging the secure credentials / passwords from time to time. Hence the title BE(A)WARE \n– Be Aware and Beware!",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 4,
+    "character_count": 960
+  },
+  {
+    "chunk_id": "rbi_beware_p004_c002_3b4d7d07",
+    "content": "changing the secure credentials / passwords from time to time. Hence the title BE(A)WARE \n– Be Aware and Beware! \n \nThis booklet is part of the public awareness initiative by the Consumer Ed ucation and \nProtection Department, Reserve Bank of India and has been conceptualized by the office of \nOmbudsman, Mumbai-II.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 4,
+    "character_count": 316
+  },
+  {
+    "chunk_id": "rbi_beware_p005_c000_6c131dd9",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n2 \n \n \n \n \n \nModus Operandi and Precautions to be taken against Fraudulent \nTransactions - Banks",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 5,
+    "character_count": 232
+  },
+  {
+    "chunk_id": "rbi_beware_p006_c000_d1c16f6b",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n3 \n \n \n \n1. Phishing links \nModus Operandi \n➢ Fraudsters create a third-party phishing website which looks like an existing genuine \nwebsite, such as  - a bank’s website or an e-commerce website or a search engine, \netc.  \n➢ Links to these websites are circulated by fraudsters through Short Message Service \n(SMS) / social media / email / Instant Messenger, etc.  \n➢ Many customers click on the link \nwithout checking the detailed Uniform \nResource Locator ( URL) and enter \nsecure credentials such as  Personal \nIdentification Number ( PIN), One Time \nPassword (OTP), Password, etc., which \nare captured and used by the \nfraudsters.  \n \n \n \n \n \n \n \n \n \n \n \n \n  \nPrecautions \n➢ Do not click on unknown / unverified links and immediately delete such SMS / email sent by \nunknown sender to avoid accessing them by mistake in future.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 6,
+    "character_count": 967
+  },
+  {
+    "chunk_id": "rbi_beware_p006_c001_9674a5fa",
+    "content": "Precautions \n➢ Do not click on unknown / unverified links and immediately delete such SMS / email sent by \nunknown sender to avoid accessing them by mistake in future.  \n➢ Unsubscribe the mails providing links to a bank / e -commerce / search engine website and block \nthe sender’s e-mail ID, before deleting such emails.  \n➢ Always go to the official website of your bank / service provider. Carefully verify the website details \nespecially where it requires entering financial credentials. Check for the secure sign (https with a \npadlock symbol) on the website before entering secure credentials. \n➢ Check URLs and domain names received in emails for spelling errors. In case of suspicion, inform \nthe police. \n➢ local police/cybercrime branch immediately.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 6,
+    "character_count": 759
+  },
+  {
+    "chunk_id": "rbi_beware_p007_c000_13785968",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n4 \n \n \n \n2. Vishing calls \nModus Operandi \n➢ Imposters call or approach the customers through telephone call / social media posing \nas bankers / company executives / insurance agents / government officials, etc.  To \ngain confidence, imposters share a few customer details such as the customer’s name \nor date of birth.  \n➢ In some cases, imposters pressurize  / trick \ncustomers into sharing confidential details \nsuch as passwords  / OTP / PIN / Card \nVerification Value ( CVV) etc., by citing an \nurgency / emergency such as - need to block \nan unauthorised transaction, payment \nrequired to stop  some penalty, an attractive \ndiscount, etc. These credentials are then used \nto defraud the customers. \n \n \n \n \n \n \n \n \n  \nPrecautions \n➢ Bank officials / financial institutions / RBI / any genuine entity never ask customers to",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 7,
+    "character_count": 964
+  },
+  {
+    "chunk_id": "rbi_beware_p007_c001_a299c596",
+    "content": "discount, etc. These credentials are then used \nto defraud the customers. \n \n \n \n \n \n \n \n \n  \nPrecautions \n➢ Bank officials / financial institutions / RBI / any genuine entity never ask customers to \nshare confidential information such as username / password / card details / CVV / OTP.  \n➢ Never share these  confidential details with anyone , even your own family members, \nand friends.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 7,
+    "character_count": 388
+  },
+  {
+    "chunk_id": "rbi_beware_p008_c000_7baa871c",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n5 \n \n \n \n3. Frauds using online sales platforms \nModus Operandi  \n➢ Fraudsters pretend to be buyers on online sales platforms and show an interest in \nseller’s product/s. Many fraudsters pretend to be defence personnel posted in remote \nlocations to gain confidence.  \n➢ Instead of paying money to the seller, they use the “request money” option through the \nUnified Payments Interface (UPI) app and insist that the seller approve the request by \nentering UPI PIN. Once the seller enters the PIN , money is transferred to the \nfraudster’s account. \n \n \n \n \n \n \n \n \n \n \nPlease enter PIN  \nto receive money!! \nPrecautions \n➢ Always be careful when you are buying or selling products using online sales platforms. \n➢ Always remember that there is no need to enter PIN / password  anywhere to receive \nmoney.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 8,
+    "character_count": 940
+  },
+  {
+    "chunk_id": "rbi_beware_p008_c001_444544ae",
+    "content": "Precautions \n➢ Always be careful when you are buying or selling products using online sales platforms. \n➢ Always remember that there is no need to enter PIN / password  anywhere to receive \nmoney.  \n➢ If UPI or any other app requires you to enter PIN to complete a transaction, it means you \nwill be sending money instead of receiving it.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 8,
+    "character_count": 338
+  },
+  {
+    "chunk_id": "rbi_beware_p009_c000_05d8b0fb",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n6 \n4  \n \n \n4. Frauds due to the use of unknown / unverified mobile apps  \nModus Operandi \n➢ Fraudsters circulate through SMS / email / social media / Instant Messenger, etc. , \ncertain app links, masked to appear   similar to the existing apps of authorised entities.  \n➢ Fraudsters trick the customer to click on such links which results in downloading of \nunknown / unverified apps on the customer’s mobile / laptop / desktop, etc.,  \n➢ Once the malicious application is downloaded, the fraudster gains complete access to \nthe customer’s device. These include confidential details stored on the device  and \nmessages / OTPs received before / after installation of such apps. \n \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Never download an application from any unverified / unknown sources or on being asked/ \nguided  by an unknown person.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 9,
+    "character_count": 966
+  },
+  {
+    "chunk_id": "rbi_beware_p009_c001_0014db45",
+    "content": "Precautions \n➢ Never download an application from any unverified / unknown sources or on being asked/ \nguided  by an unknown person. \n➢ As a prudent practice before downloading, check on the publishers / owners of the app \nbeing downloaded as well as its  user ratings etc. \n➢ While downloading an application, check the permission/s and the access to your data  it \nseeks, such as contacts, photographs, etc. Only give those permissions which a re \nabsolutely required to use the desired application.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 9,
+    "character_count": 501
+  },
+  {
+    "chunk_id": "rbi_beware_p010_c000_805c1e19",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n7 \n \n \n5. ATM card skimming \nModus Operandi   \n➢ Fraudsters install skimming devices in ATM machines and steal data from the \ncustomer’s card.  \n➢ Fraudsters may also install a dummy keypad  or a \nsmall / pinhole camera, well-hidden from plain sight to \ncapture ATM PIN. \n➢ Sometimes, fraudsters pretend ing to be other \ncustomer standing near-by gain access to  the PIN \nwhen the customer enters it in an ATM machine.  \n➢ This data is then used to create a duplicate card and \nwithdraw money from the customer’s account. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Always check that there is no extra device attached, near the card insertion slot or keypad of \nthe ATM machine, before making a transaction.   \n➢ Cover the keypad with your other hand while entering the PIN.  \n➢ NEVER write the PIN on your ATM card.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 10,
+    "character_count": 954
+  },
+  {
+    "chunk_id": "rbi_beware_p010_c001_5421af8a",
+    "content": "the ATM machine, before making a transaction.   \n➢ Cover the keypad with your other hand while entering the PIN.  \n➢ NEVER write the PIN on your ATM card. \n➢ Do NOT enter the PIN in the presence of any other / unknown person standing close to you. \n➢ Do NOT give your ATM card to anyone for withdrawal of cash.    \n➢ Do NOT follow the instructions given by any unknown person or take assistance  / guidance \nfrom strangers / unknown persons at the ATMs. \n➢ If cash is not dispensed at the ATM, press the ‘Cancel’ button and wait for the home screen to \nappear before leaving the ATM.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 10,
+    "character_count": 583
+  },
+  {
+    "chunk_id": "rbi_beware_p011_c000_75b5d261",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n8 \n \n \n \n6. Frauds using screen sharing app / Remote access \nModus Operandi  \n➢ Fraudsters trick the customer to download a screen sharing app.  \n➢ Using such app, the fraudsters can watch / control the customer’s mobile / laptop and \ngain access to the financial credentials of the customer. \n➢ Fraudsters use this information to  carry out unauthorised transfer of funds or make \npayments using the customer’s Internet banking / payment apps. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n  \nPrecautions \n➢ If your device faces any technical glitch and you need to download any screen sharing app, \ndeactivate / log out of all payment related apps from your device. \n➢ Download such apps only when you are advised through the official Toll-free number of the \ncompany as appearing in its official website . Do not download such apps in case an",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 11,
+    "character_count": 964
+  },
+  {
+    "chunk_id": "rbi_beware_p011_c001_05bcb5fa",
+    "content": "➢ Download such apps only when you are advised through the official Toll-free number of the \ncompany as appearing in its official website . Do not download such apps in case an \nexecutive of the company contacts you through his / her personal contact number. \n➢ As soon as the work is completed, ensure that the screen sharing app is removed from your \ndevice.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 11,
+    "character_count": 360
+  },
+  {
+    "chunk_id": "rbi_beware_p012_c000_9f6b170b",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n9 \n \n \n \n7. SIM swap / SIM cloning \nModus Operandi  \n➢ Fraudsters gain access to the customer’s Subscriber Identity Module  (SIM) card or \nmay obtain a duplicate SIM card \n(including electronic -SIM) for the \nregistered mobile number connected to \nthe customer’s bank account.  \n➢ Fraudsters use the OTP received on \nsuch duplicate SIM  to carry out \nunauthorised transactions.  \n➢ Fraudsters generally collect the \npersonal / identity details from the \ncustomer by  posing as a telephone / \nmobile network staff and request the \ncustomer details in the name of offers \nsuch as  - to provide free upgrade of \nSIM card from 3G to 4G or to provide \nadditional benefits on the SIM card. \n \n \n \n \n \n \n \n  \nPrecautions \n➢ Never share identity credentials pertaining to your SIM card.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 12,
+    "character_count": 914
+  },
+  {
+    "chunk_id": "rbi_beware_p012_c001_f723e443",
+    "content": "SIM card from 3G to 4G or to provide \nadditional benefits on the SIM card. \n \n \n \n \n \n \n \n  \nPrecautions \n➢ Never share identity credentials pertaining to your SIM card.   \n➢ Be watchful regarding mobile network access in your phone. If there is no mobile network in your \nphone for a considerable amount of time in a regular environment, immediately contact the mobile \noperator to ensure that no duplicate SIM is being / has been issued for your mobile number.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 12,
+    "character_count": 462
+  },
+  {
+    "chunk_id": "rbi_beware_p013_c000_0e9ca5e3",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n10 \n \n \n \n \n8. Frauds by compromising credentials on results through search engines  \nModus Operandi \n➢ Customers use search engines to obtain contact details / customer care numbers of \ntheir bank, insurance company, Aadh aar updation centre, etc. These contact details \non search engines often do NOT belong to the respective entity but are made to appear \nas such by fraudsters. \n➢ Customers may end up contacting \nunknown / unverified contact \nnumbers of the fraudsters \ndisplayed as bank  / company’s \ncontact numbers on search engine.  \n➢ Once the customers call on these \ncontact numbers, the imposters ask \nthe customers to share their card \ncredentials / details for verification.  \n➢ Assuming the fraudster to be a genuine representative of the RE, customers share \ntheir secure details and thus fall prey to frauds.  \n \n \n \n \n \n \n \n \n \nPrecautions",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 13,
+    "character_count": 994
+  },
+  {
+    "chunk_id": "rbi_beware_p013_c001_05f3d432",
+    "content": "➢ Assuming the fraudster to be a genuine representative of the RE, customers share \ntheir secure details and thus fall prey to frauds.  \n \n \n \n \n \n \n \n \n \nPrecautions  \n➢ Always obtain the customer care contact details from the official websites of banks / \ncompanies. \n➢ Do not call the numbers directly displayed on the search engine results page as these \nare often camouflaged by fraudsters. \n➢ Please also note that customer care numbers are never in the form of mobile numbers.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 13,
+    "character_count": 483
+  },
+  {
+    "chunk_id": "rbi_beware_p014_c000_42e71e41",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n11 \n \n \n \n9. Scam through QR code scan \nModus Operandi  \n➢ Fraudsters often contact customers under various pretext s and trick them into \nscanning Quick Response (QR) codes using the apps on the customers’ phone.  \n➢ By scanning such QR codes, customers may unknowingly authorise the fraudsters to \nwithdraw money from their account. \n \n \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Be cautious while scanning QR code/s using any payment app. QR codes have account \ndetails embedded in them to transfer money to a particular account. \n➢ Never scan any QR code to receive money. Transactions involving receipt of money do \nnot require scanning barcodes / QR codes or entering mobile banking PIN (m-PIN), \npasswords, etc.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 14,
+    "character_count": 845
+  },
+  {
+    "chunk_id": "rbi_beware_p015_c000_ce6d2f76",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n12 \n \n \n10. Impersonation on social media \nModus Operandi \n➢ Fraudsters create fake account s using details of the users of social media platforms \nsuch as Facebook, Instagram, Twitter, etc.  \n➢ Fraudsters then send a request to the users’  friends asking for money for urgent \nmedical purposes, payments, etc. \n➢ Fraudsters, using fake details, also contact users and gain users’ trust over a period \nof time. When the users’ share their personal or private information, the fraudsters use \nsuch information to blackmail or extort money from the users.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Always verify the genuineness of a fund request from a friend / relative by confirming \nthrough a phone call / physical meeting to be sure that the profile is not impersonated. \n➢ Do not make payments to unknown persons online.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 15,
+    "character_count": 962
+  },
+  {
+    "chunk_id": "rbi_beware_p015_c001_2d93c5fe",
+    "content": "through a phone call / physical meeting to be sure that the profile is not impersonated. \n➢ Do not make payments to unknown persons online. \n➢ Do not share personal and confidential information on social media platforms.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 15,
+    "character_count": 220
+  },
+  {
+    "chunk_id": "rbi_beware_p016_c000_7f99b5ce",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n13 \n \n \n \n11. Juice jacking \nModus Operandi \n➢ The charging port of a mobile, can also be used to transfer files / data.  \n➢ Fraudsters use public charging ports to transfer malware to customer phones connected \nthere and take control / access / steal data sensitive data such as emails, SMS, saved \npasswords, etc. from the customers’ mobile phones (Juice Jacking).  \n \n \n \n \n \n \n \n \n \n \n \n \n  \nPrecaution  \n➢ Avoid using public / unknown charging ports / cables.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 16,
+    "character_count": 600
+  },
+  {
+    "chunk_id": "rbi_beware_p017_c000_3d3decf4",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n14 \n \n \n \n \n12. Lottery fraud \nModus Operandi \n➢ Fraudsters send email s or make phone call s that a customer has  won a huge lottery. \nHowever, in order to receive the money, the fraudsters ask the customers to confirm their \nidentity by entering their bank account / credit card details on a website from which data \nis captured by the fraudsters. \n➢ Fraudsters also ask the customers to pay taxes/ forex charges / upfront or pay the shipping \ncharges, processing / handling fee, etc., to receive the \nlottery / product. \n➢ Fraudsters in some cases, may also pose  as a \nrepresentative of RBI or a foreign bank  / company / \ninternational financial institution and ask the customer \nto transfer a relatively small amount in order to receive \na larger amount in foreign currency from that institution. \n➢ Since the requested money is generally a very small",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 17,
+    "character_count": 993
+  },
+  {
+    "chunk_id": "rbi_beware_p017_c001_bb0d368f",
+    "content": "to transfer a relatively small amount in order to receive \na larger amount in foreign currency from that institution. \n➢ Since the requested money is generally a very small \npercentage of the promised lottery / prize, the customer \nmay fall into the trap of the fraudster  and make the \npayment. \n \n \n \n \n \n  \nPrecautions \n➢ Beware of such unbelievable lottery or offers  - nobody gives free money, especially such \nhuge amounts of money.   \n➢ Do not make payments or share secure credentials in response to any lottery calls / emails.  \n➢ RBI never opens accounts of members of public or takes deposits from them. Such \nmessages are fraudulent. \n➢ RBI never asks for personal / bank details of members of public. Beware of fake RBI logos \nand messages. \n➢ Never respond to messages offering  / promising prize money, government aid and  Know \nYour Customer (KYC) updation to receive prize money from banks, institutions etc.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 17,
+    "character_count": 925
+  },
+  {
+    "chunk_id": "rbi_beware_p018_c000_443415b1",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n15 \n \n \n \n13. Online job fraud \nModus Operandi \n➢ Fraudsters create fake  job search websites and when the job seekers share secure \ncredentials of their bank account / credit card / debit card on these websites during \nregistration, their accounts are compromised. \n➢ Fraudsters also pose as officials of reputed company (s) and offer employment after \nconducting fake interviews. The job seeker is then induced to transfer funds  for \nregistration, mandatory training program, laptop, etc. \n \n \n \n \n \n \n \n \n  \nPrecautions \n➢ For any job offer, including from overseas entities, first confirm the identity and contact \ndetails of the employing company / its representative. \n➢ Always remember that a genuine company offering a job will never ask for money for \noffering the job.  \n➢ Do not make payments on unknown job search websites.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 18,
+    "character_count": 972
+  },
+  {
+    "chunk_id": "rbi_beware_p019_c000_e3f00ba9",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n16 \n \n \n14. Money mules  \nModus Operandi \n➢ Money Mule is a term used to describe innocent victims who are duped by fraudsters into \nlaundering stolen / illegal money via their bank account/s. \n \n \n \n➢ Fraudsters contact customers via emails, social media, etc., and convince them to receive \nmoney into their bank accounts (money mule), in exchange for attractive commissions. \n➢ The money mule is then directed to transfer the money to another money mule’s account, \nstarting a chain that ultimately results in the money getting transferred to the fraudster’s \naccount. \n➢ Alternatively, the fraudster may direct the money mule to withdraw cash and hand it over \nto someone. \n➢ When such frauds are reported, the money mule becomes the target of police investigation \nfor money laundering.  \n \n \n \n \n \n \n \n  \nPrecautions",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 19,
+    "character_count": 958
+  },
+  {
+    "chunk_id": "rbi_beware_p019_c001_d55c680e",
+    "content": "to someone. \n➢ When such frauds are reported, the money mule becomes the target of police investigation \nfor money laundering.  \n \n \n \n \n \n \n \n  \nPrecautions \n➢ Do not allow others to use your account to receive or transfer money for a fee / payment. \n➢ Do not respond to emails asking for your bank account details. \n➢ Do not get carried away by attractive offers  / commissions and give  consent to receive \nunauthorised money and to transfer them to others or withdraw cash and give  it out for a \nhandsome fee. \n➢ If the source of funds is not genuine, or the rationale for underlying transaction is  not  proved \nto authorities, the receiver of money is likely to land  in serious trouble with police and other \nlaw enforcement agencies.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 19,
+    "character_count": 742
+  },
+  {
+    "chunk_id": "rbi_beware_p020_c000_9e04184c",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n17 \n \n \n \n \n \n \nModus Operandi and Precautions to be taken against Fraudulent \nTransactions – Non Banking Financial Companies (NBFCs)",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 20,
+    "character_count": 269
+  },
+  {
+    "chunk_id": "rbi_beware_p021_c000_7419b308",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n18 \n \n \n \n \n \n1. Fake advertisements for extending loans by fraudsters \nModus Operandi \n➢ Fraudsters issue fake advertisements offering personal loans at very attractive and low \nrates of interest or easy repayment options or without any requirement of collateral/ \nsecurity, etc.  \n➢ Fraudsters send emails with such offers and ask the borrowers to contact them. To \ngain credibility with the gullible borrowers and to induce confidence, these email -ids \nare made to look-like the emails IDs of senior officials of well -known / genuine Non-\nBanking Financial Companies (NBFCs). \n➢ When borrowers approach the fraudsters \nfor loans, the fraudsters take money from \nthe borrowers in the name of various upfront \ncharges like processing fee s, Goods and \nServices Tax ( GST), intercity charge, \nadvance Equated Monthly Instalment (EMI),",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 21,
+    "character_count": 972
+  },
+  {
+    "chunk_id": "rbi_beware_p021_c001_aff60c7b",
+    "content": "the borrowers in the name of various upfront \ncharges like processing fee s, Goods and \nServices Tax ( GST), intercity charge, \nadvance Equated Monthly Instalment (EMI), \netc., and abscond without disbursing the \nloans. \n➢ Fraudsters also create fake website links to \nshow up on search engines, when people search for information on loans. \n \n \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Loan processing fee charged by NBFCs  / banks is deducted from the sanctioned loan \namount and not demanded upfront in cash from the borrower.  \n➢ Never pay any processing fee in advance as NBFCs / banks will never ask for an \nadvance fee before the processing of loan application.  \n➢ Do not make payments or enter secure credentials against online offer of loans at low \ninterest rates, etc., without check ing / verifying  the particulars through genuine sources.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 21,
+    "character_count": 845
+  },
+  {
+    "chunk_id": "rbi_beware_p022_c000_7ee34f7b",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n19 \n \n \n \n \n2. SMS / Email / Instant Messaging / Call scams \nModus Operandi \n➢ Fraudsters circulate fake messages in instant messaging apps / SMS / social media  \nplatforms on attractive loans and use the logo of any known NBFC as profile picture in \nthe mobile number shared by them to \ninduce credibility.                  \n➢ The fraudsters may even share their \nAadhaar card / Pan Card and fake \nNBFC ID card.  \n➢ After sending such bulk messages / \nSMS / emails, the fraudsters call \nrandom people and share fake \nsanction letters, copies of fake \ncheques, etc., and demand various \ncharges. Once the borrowers pay these \ncharges, the fraudsters abscond with the money . \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Never believe loan offers made by people on their own through telephones / emails, etc.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 22,
+    "character_count": 932
+  },
+  {
+    "chunk_id": "rbi_beware_p022_c001_3e789c19",
+    "content": "charges, the fraudsters abscond with the money . \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Never believe loan offers made by people on their own through telephones / emails, etc. \n➢ Never make any payment against such offers or share any personal / financial credentials \nagainst such offers without cross-checking that it is genuine through other sources. \n➢ Never click on links sent through SMS / emails or reply to promotional SMS / emails. \n➢ Never open / respond to emails from unknown sources containing suspicious attachment or \nphishing links.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 22,
+    "character_count": 544
+  },
+  {
+    "chunk_id": "rbi_beware_p023_c000_8c770221",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n20 \n \n \n \n \n3. OTP based Frauds \nModus Operandi \n➢ Fraudsters impersonating as NBFCs, send SMS / messages  offering loans or \nenhancement of credit limit  on NBFC/bank customers’ loan accounts,  and ask  \nthe customers to contact them on a mobile number.  \n➢ When the customers call such numbers, fraudsters ask them to fill forms to collect their \nfinancial credentials. Fraudsters then induce / convince the customers to share the \nOTP or PIN details and carry out unauthorised transfers from the customers’ accounts. \n \n \n \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Never share OTP / PIN / personal details, etc., in any form with anyone , including your own \nfriends and family members. \n➢ Regularly check SMS / emails to ensure that no OTP is generated without your  prior \nknowledge.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 23,
+    "character_count": 916
+  },
+  {
+    "chunk_id": "rbi_beware_p023_c001_fc6bd431",
+    "content": "friends and family members. \n➢ Regularly check SMS / emails to ensure that no OTP is generated without your  prior \nknowledge. \n➢ Always access the official website of bank / NBFC / e-wallet provider or contact the branch to \navail their services and / or seek product and services related information and clarifications.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 23,
+    "character_count": 321
+  },
+  {
+    "chunk_id": "rbi_beware_p024_c000_f926431e",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n21 \n \n \n \n4. Fake loan websites / App frauds \nModus Operandi \n➢ Fraudsters create unscrupulous loan apps which offer instant and short-term loans. \nThese apps  dupe the borrowers and may also charge \nsignificantly higher interest rates. \n➢ To attract gullible borrowers , the fraudsters advertise \n“limited period offers” and ask borrowers  to make \nurgent decisions using pressure  tactics.  \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Verify if the lender is registered with the Government / Regulator /authorised agencies  \n➢ Check whether the lender has provided a physical address or contact information  to \nensure it is not difficult to contact them  later.  \n➢ Beware if the lender  appears more interested in obtaining  personal details rather than in \nchecking credit scores .",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 24,
+    "character_count": 930
+  },
+  {
+    "chunk_id": "rbi_beware_p024_c001_04330b2d",
+    "content": "ensure it is not difficult to contact them  later.  \n➢ Beware if the lender  appears more interested in obtaining  personal details rather than in \nchecking credit scores . \n➢ Remember that any reputed NBFC / bank will never ask for payment before processing \nthe loan application.  \n➢ Genuine loan providers never offer money without verifying documents and other credentials of \nthe borrowers. \n➢ Verify if these NBFC-backed loan apps are genuine.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 24,
+    "character_count": 449
+  },
+  {
+    "chunk_id": "rbi_beware_p025_c000_7a1a7dce",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n22 \n \n \n \n5. Money circulation / Ponzi / Multi-Level Marketing (MLM)  \nschemes fraud \nModus Operandi \n➢ Fraudsters use MLM / Chain Marketing / Pyramid \nStructure schemes to promise easy or quick \nmoney upon enrolment / adding of members.  \n➢ The schemes not only assure high returns but also \npay the first few instalments (EMIs) to gain \nconfidence of gullible perso ns and attract more \ninvestors through word of mouth publicity. \n➢ The schemes encourage addition of more people \nto the chain / group . Commission is paid to  the \nenroller for the number of people joining the \nscheme, rather than for the sale of products. \n➢ This model becomes unsustainable after some time when number of pe rsons joining \nthe scheme starts declining.  Thereafter, the fraudsters close the scheme and \ndisappear with the money invested by the people till then.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 25,
+    "character_count": 984
+  },
+  {
+    "chunk_id": "rbi_beware_p025_c001_1b70255d",
+    "content": "the scheme starts declining.  Thereafter, the fraudsters close the scheme and \ndisappear with the money invested by the people till then. \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPrecautions \n➢ Returns are proportional to risks. Higher the return, higher is the risk.  \n➢ Any scheme offering abnormally high returns (40-50% p a) consistently, could be the first sign of a \npotential fraud and caution needs to be exercised.    \n➢ Always notice that any payment / commission / bonus / percentage of profit without the actual sale \nof goods / service is suspicious and may lead to a fraud.  \n➢  Do not be tempted by promises of high returns offered by entities running Multi -Level Marketing / \nChain Marketing / Pyramid Structure schemes.  \n➢ Acceptance of money under Money Circulation / Multi -level Marketing / Pyramid structures is a \ncognizable offence under the Prize Chits and Money Circulation Schemes (Banning) Act, 1978.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 25,
+    "character_count": 917
+  },
+  {
+    "chunk_id": "rbi_beware_p025_c002_cf537071",
+    "content": "➢ Acceptance of money under Money Circulation / Multi -level Marketing / Pyramid structures is a \ncognizable offence under the Prize Chits and Money Circulation Schemes (Banning) Act, 1978.  \n➢ In case of such offers or information of such schemes, a complaint must be immediately lodged with \nthe State Police.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 25,
+    "character_count": 311
+  },
+  {
+    "chunk_id": "rbi_beware_p026_c000_ea271e33",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n23 \n \n \n \n \n6. Fraudulent loans with forged documents \nModus Operandi \n➢ Fraudsters use forged documents to avail services from financial institutions.  \n➢ Fraudsters commit identity thefts, steal personal information of customers such as \nidentity cards, bank account details etc., and use this information or credentials to avail \nbenefits from a financial institution.  \n➢ Fraudsters pose as NBFC employees and col lect KYC related documents from \ncustomers. \n \n \n \n \n \n \n \n \n \n  \nPrecautions \n➢ Exercise due care and vigilance while providing KYC and other personal documents, including \nthe National Automated Clearing House (NACH) form for loan sanction / availing of credit \nfacility from any entity, especially individuals posing to be representatives of these entities.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 26,
+    "character_count": 914
+  },
+  {
+    "chunk_id": "rbi_beware_p026_c001_b74284c3",
+    "content": "the National Automated Clearing House (NACH) form for loan sanction / availing of credit \nfacility from any entity, especially individuals posing to be representatives of these entities.  \n➢ Such documents should be shared only with the entity’s authorised personnel or on authorised \nemail IDs of the entities.  \n➢ Follow up with the concerned entities to ensure that the documents shared by you are purged \nimmediately by them in case of non-sanction of loan and/ or post closure of the loan account.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 26,
+    "character_count": 502
+  },
+  {
+    "chunk_id": "rbi_beware_p027_c000_e0ff1ff8",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n24 \n \n \n \n \n \nGeneral Precautions to be taken for financial transactions",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 27,
+    "character_count": 208
+  },
+  {
+    "chunk_id": "rbi_beware_p028_c000_9d01ac87",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n25 \n \n \n \n \nGeneral precautions \n➢ Be wary of suspicious looking pop ups that appear during your browsing session s on \ninternet.   \n➢ Always check for a secure payment gateway (https:// - URL with a pad \nlock symbol) before making online payments / transactions. \n➢ Keep the PIN (Personal Identification \nNumber), password, and credit or debit card \nnumber, CVV, etc., private and do not share \nthe confidential financial information with \nbanks/ financial institutions, friends or even \nfamily members.  \n➢ Avoid saving card details on websites  / \ndevices / public laptop / desktops. \n➢ Turn on two-factor authentication where such \nfacility is available. \n➢ Never open  / respond to emails from \nunknown sources as these may contain suspicious attachment or \nphishing links.   \n➢ Do not share copies of chequebook, KYC documents with strangers.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 28,
+    "character_count": 984
+  },
+  {
+    "chunk_id": "rbi_beware_p028_c001_6c59616e",
+    "content": "➢ Never open  / respond to emails from \nunknown sources as these may contain suspicious attachment or \nphishing links.   \n➢ Do not share copies of chequebook, KYC documents with strangers. \n \nFor device / computer security \n➢ Change passwords at regular intervals. \n➢ Install antivirus on  your devices and install updates \nwhenever available. \n➢ Always scan unknown Universal Serial Bus  (USB) \ndrives / devices before usage. \n➢ Do not leave your device unlocked. \n➢ Configure auto lock of the device after a specified time. \n➢ Do not install any unknown applications or software on \nyour phone / laptop. \n➢ Do not store passwords or confidential information on devices.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 28,
+    "character_count": 671
+  },
+  {
+    "chunk_id": "rbi_beware_p029_c000_4786b2fd",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n26 \n \n \n \nFor safe internet browsing \n➢ Avoid visiting unsecured / unsafe / unknown websites. \n➢ Avoid using unknown browsers. \n➢ Avoid using / saving passwords on public devices. \n➢ Avoid entering secure credentials on unknown websites/ public devices. \n➢ Do not share private information with anyone, particularly unknown persons on \nsocial media. \n➢ Always verify security of any webpage (https:// - URL with a pad lock \nsymbol), more so when an email or SMS link is redirected  to such \npages.  \n \nFor safe internet banking \n➢ Always use virtual keyboard on public devices since the keystrokes can also be \ncaptured through compromised \ndevices, keyboard, etc. \n➢ Log out of the internet banking \nsession immediately after usage. \n➢ Update passwords on  a periodic \nbasis.  \n➢ Do not use same passwords for \nyour email and internet banking.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 29,
+    "character_count": 980
+  },
+  {
+    "chunk_id": "rbi_beware_p029_c001_adb5fa9b",
+    "content": "➢ Log out of the internet banking \nsession immediately after usage. \n➢ Update passwords on  a periodic \nbasis.  \n➢ Do not use same passwords for \nyour email and internet banking. \n➢ Avoid using public terminals (viz. \ncyber caf e, etc.) for financial \ntransactions.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 29,
+    "character_count": 265
+  },
+  {
+    "chunk_id": "rbi_beware_p030_c000_af616ed1",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n27 \n \n \n \n \n \nFactors indicating that a phone is being spied \n➢ Unfamiliar applications are being downloaded on the phone. \n➢ There is a faster than usual draining of phone battery.  \n➢ Phone turning hot may be a sign of someone spying by running a spyware in the \nbackground. \n➢ An unusual surge in the amount of data consumption can sometimes be a sign that a \nspyware is running in the background. \n➢ Spyware apps might sometimes interfere with a phone’s shutdown process so that the \ndevice fails to turn off properly or takes an unusually long time to do so. \n➢ Note that text messages can be used by spyware and malware to send and receive \ndata. \n \nActions to be taken after occurrence of a fraud \n➢ Block not only the debit card / credit card but also freeze the debit in the bank account",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 30,
+    "character_count": 932
+  },
+  {
+    "chunk_id": "rbi_beware_p030_c001_dbf2c889",
+    "content": "data. \n \nActions to be taken after occurrence of a fraud \n➢ Block not only the debit card / credit card but also freeze the debit in the bank account \nlinked to the card by visiting your branch or calling the official customer care number \navailable on the bank’s website. Also, check and ensure the safety of other banking \nchannels such as Net banking, Mobile banking etc ., to prevent perpe tuation of the \nfraud once the debit/ credit cards, etc., are blocked following a fraud.  \n➢ Dial helpline number 155260 or 1930 or report the incident on National Cybercrime \nReporting Portal (www.cybercrime.gov.in). \nReset Mobile: Use (Setting-Reset-Factory Data) to reset mobile if a fraud has occurred \ndue to a data leak from mobile. \n \nPrecautions related to Debit / Credit cards \n➢ You should deactivate various features of credit  / debit card, viz., online transactions \nboth for domestic and international transactions, in case you are not going to use the",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 30,
+    "character_count": 960
+  },
+  {
+    "chunk_id": "rbi_beware_p030_c002_ecde1a1d",
+    "content": "➢ You should deactivate various features of credit  / debit card, viz., online transactions \nboth for domestic and international transactions, in case you are not going to use the \ncard for a while and activate the same only when the card usage is required. \n➢ Similarly, Near Field Communication (NFC) feature should be deactivated, if the card \nis not to be used. \n➢ Before entering PIN at any Point of Sale (POS) site or while using the card at an NFC \nreader, you must carefully check the amount displayed on the POS machine screen \nand NFC reader.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 30,
+    "character_count": 552
+  },
+  {
+    "chunk_id": "rbi_beware_p031_c000_ffa717d8",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n28 \n \n \n \n \n \n \n➢ Never let the merchant take the card away from your sight for swiping while making a \ntransaction.  \n➢ Cover the keypad with your other hand while entering the PIN at a POS site / ATM. \n \nFor E-mail account security \n➢ Do not click  on links sent through  emails \nfrom unknown addresses / names. \n➢ Avoid opening emails on public or free \nnetworks. \n➢ Do not store secure credentials / bank \npasswords, etc., in emails. \n \n \nFor password security \n➢ Use a combination of alphanumeric and special characters in your password. \n➢ Keep two factor \nauthentication for all your \naccounts, if such facility is \navailable. \n➢ Change your passwords \nperiodically. \n➢ Avoid having you date of \nbirth, spouse name, car \nnumber etc. as passwords.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 31,
+    "character_count": 889
+  },
+  {
+    "chunk_id": "rbi_beware_p032_c000_c4394f62",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n29 \n \n \n \n \n \nHow do you know whether an NBFC accepting deposit is genuine or not? \n➢ Verify whether the name of NBFC appears in the list of deposit taking NBFCs entitled \nto accept deposits, available at https://rbi.org.in and to ensure that it is not appearing \nin the list of companies prohibited from accepting deposits. \n➢ NBFCs must prominently display the Certificate of Registration (CoR) issued by the \nReserve Bank on its site / in its office. This certificate should also reflect that the NBFC \nhas been specifically authorised by RBI to accept deposits. Scrutinize the certificate to \nensure that the NBFC is authorised to accept deposits. \n➢ NBFCs cannot accept deposit s for a period less than 12 -months and more than 60 \nmonths and the maximum interest rate that an NBFC can pay to a depositor should \nnot exceed 12.5%.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 32,
+    "character_count": 971
+  },
+  {
+    "chunk_id": "rbi_beware_p032_c001_18f7cedf",
+    "content": "➢ NBFCs cannot accept deposit s for a period less than 12 -months and more than 60 \nmonths and the maximum interest rate that an NBFC can pay to a depositor should \nnot exceed 12.5%.  \n➢ The Reserve Bank publishes the change in the interest rates on  https://rbi.org.in → \nSitemap → NBFC List → FAQs.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 32,
+    "character_count": 300
+  },
+  {
+    "chunk_id": "rbi_beware_p033_c000_93aff0f7",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n30 \n \n \n \n \nPrecautions to be taken by depositors \n➢ When depositing money, insist on a proper receipt for each and every deposit made \nwith the bank / NBFC / company.  \n➢ The receipt should be duly signed by an officer authorised by the company and should \nstate, inter alia, the date of the deposit, the name of the depositor, the amount in words \nand figures, rate of interest payable, maturity date and amount. \n➢ In the case of brokers  / agents, etc., collecting public deposits on behalf of NBFCs, \nverify that the brokers / agents are duly authorised for the purpose by the concerned \nNBFC. \n➢ Remember that the Deposit Insurance facility is not available to depositors of NBFCs.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 33,
+    "character_count": 823
+  },
+  {
+    "chunk_id": "rbi_beware_p034_c000_e9431a99",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n31 \n \n \n \nFile a complaint  \n \nComplaint to RBI Ombudsman \n➢ For filing complaints online, please visit the link at https://cms.rbi.org.in/   \n➢ Complaints in physical  / paper form can be sent to CRPC , Reserve Bank of India, \nCentral Vista, Sector -17, Chandigarh -160 017. \n \nComplaint to Securities and Exchange Board of India (SEBI) \n➢ Please visit the link at  https://www.sebi.gov.in/  \n \nComplaint to Insurance Regulatory and Development Authority of India (IRDAI) \n➢ Please visit the link at  https://www.irdai.gov.in/ \n  \nComplaint to National Housing Bank (NHB) \n➢ Please visit the link at https://nhb.org.in/ \n \nComplaint to Cyber Police Station \n➢ Please visit https://cybercrime.gov.in/ \n \n**********",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 34,
+    "character_count": 850
+  },
+  {
+    "chunk_id": "rbi_beware_p035_c000_6f17440e",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n32 \n \n \n \nGlossary  \n \n➢ Advance fee/Processing fee/Token fee: These include preliminary payments such as \ndocumentation charges, meeting expenses, processing fees , other charges that may be \napplicable for disbursal of the loan to a borrower. \n➢ Two-factor authentication: Authentication methodologies involve three basic ‘factors’ - \nsomething the user knows (e.g., password, PIN - either static or one time generated); \nsomething the user has (e.g., ATM/ smart card number, expiry date and CVV that is printed \non the card); and something the user is (e.g., biometric characteristic, such as a fingerprint). \nTwo-factor authentication (also known as 2FA) provides identification of users by means of \na combination of two different components - what the user has and what the user knows/is \nto complete a transaction.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 35,
+    "character_count": 957
+  },
+  {
+    "chunk_id": "rbi_beware_p035_c001_e16698bb",
+    "content": "a combination of two different components - what the user has and what the user knows/is \nto complete a transaction.  \n➢ Authorisation: The response from a card -issuing b ank to a merchant’s transaction \nauthorisation request indicating that the payment information is valid and funds are \navailable on the customer’s credit card. \n➢ Card number: The number assigned by a credit card association or card issuing bank to \na card. This information must be provided to a merchant by a customer in order to make \na credit card payment  but should not be shared with anyone else . The string of digits  is \nprinted on the card.  \n➢ Credit card: A card that allow s paying for products or services by availing \nunsecured/secured credit from a financial institution. \n➢ Credit limit:  The term refers to the maximum amount of credit a financial institution \nextends to a customer. A lending institution extends a credit limit on a credit card based",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 35,
+    "character_count": 942
+  },
+  {
+    "chunk_id": "rbi_beware_p035_c002_b75f3f2e",
+    "content": "➢ Credit limit:  The term refers to the maximum amount of credit a financial institution \nextends to a customer. A lending institution extends a credit limit on a credit card based \non the analysis of the information given by the credit -seeking applicant. The credit limit \ncan affect the customer’s credit scores and their ability to obtain credit in the future. \n➢ CVV: Stands for Card Verification Value. This is a 3-digit number printed on the card which \nis mandatory for completing most online transactions. These details are confidential and \nmust NEVER be shared with anyone. \n➢ Debit card: A card that allows paying for prod ucts or services by deduction of available \nfunds in a bank account of the cardholder.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 35,
+    "character_count": 721
+  },
+  {
+    "chunk_id": "rbi_beware_p036_c000_b5ed0ad9",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n33 \n \n \n \n \n \n \n➢ E-commerce platform: It is a platform/website that enables buying and selling of goods \nand services including digital products over digital and electronic network.  \n➢ EMI: It stands for Equated Monthly Instalment. This a fixed monthly payment (includes \nprincipal and interest) to be made by a borrower to his lender/creditor (like bank/NBFC) \neach month till the loan/credit, along with interest, taken from the lender/creditor is paid off \nby the borrower in full.   \n➢ Encryption: The process of transforming processing information into an electronic code \nto maintain its secrecy.  \n➢ Expiry date: The date on which the validity of a card, contract, agreement, document, etc. \nexpires. Transactions will be approved only in respect of cards or documents which have \nnot yet expired.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 36,
+    "character_count": 942
+  },
+  {
+    "chunk_id": "rbi_beware_p036_c001_d874204b",
+    "content": "expires. Transactions will be approved only in respect of cards or documents which have \nnot yet expired. \n➢ Gateway: It is an intermediary that provides technology infrastructure to route and facilitate \nprocessing of services such as  transactions base management, risk management, etc. \nwithout its involvement directly. Payment Gateways are entities that provide technology \ninfrastructure to route and facilitate processing of online payment transactions without any \ninvolvement in handling of funds. \n➢ Immediate payment services (IMPS):  It is an instant interbank electronic fund transfer \nservice (up to a limit) through mobile phones, provided by National Payments Corporation \nof India (NPCI).  \n➢ KYC: Stands for Know Your Customer. It is process in which the financial institution makes \nan effort to verify the identity, suitability, and risks involved with maintaining a relationship \nwith a customer by obtaining a set of documents and carrying out due diligence.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 36,
+    "character_count": 980
+  },
+  {
+    "chunk_id": "rbi_beware_p036_c002_492a5a06",
+    "content": "an effort to verify the identity, suitability, and risks involved with maintaining a relationship \nwith a customer by obtaining a set of documents and carrying out due diligence.  \n➢ Money mule: It is a term used to describe victims who are exploited by fraudsters into \nlaundering stolen / illegal money via their bank account(s). \n➢ Multi-Level Marketing: The practice of selling goods or services on behalf of a company \nin a system whereby participants receive commission on their sales as well as the sales \nof any participants they recruit.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 36,
+    "character_count": 546
+  },
+  {
+    "chunk_id": "rbi_beware_p037_c000_16f2e25d",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n34 \n \n  \n \n \n \n \n \n➢ National Automated Clearing House (NACH):  It is a centralised Electronic Clearing \nService (ECS) system operated by National Payments Corporation of India (NPCI).  \n➢ Near Field Communication (NFC): It is a  communication technology used to transmit \ndata from a NFC equipped device to a capable terminal. The NFC technology is used to \nmake a contactless payment that is carried out by keeping the smartphone/card near the \nNFC enabled machine. \n➢ National Electronic Fund T ransfer ( NEFT): It is a nation-wide centralised payment \nsystem owned and operated by RBI , which enables bank customers in India to transfer \nfunds between any two NEFT-enabled bank accounts.  \n➢ OTP: One Time Password is one of the factors in the authentication methodology, which",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 37,
+    "character_count": 917
+  },
+  {
+    "chunk_id": "rbi_beware_p037_c001_81310725",
+    "content": "funds between any two NEFT-enabled bank accounts.  \n➢ OTP: One Time Password is one of the factors in the authentication methodology, which \nthe customer knows and is often used for  carrying out online transactions.  This is \nCONFIDENTIAL and should not be shared with anyone. \n➢ Phishing: It refers to spoofed emails and / or SMSs designed t o dupe customers into \nthinking that the communication has originated from their bank / e -wallet provider and \ncontain links to extract confidential details. \n➢ Point of Sale device (POS) / Acceptance Device (mPOS):  It refers to any device / \nterminal / machine installed at Merchant Establishments which enables the merchants to \naccept payments through payment cards (credit cards, debit cards, gift cards etc.).  \n➢ Quick Response (QR) code: The QR Code is type of a two -dimensional bar code. It \nconsists of black squares arranged in a square grid on a white background. Imaging",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 37,
+    "character_count": 929
+  },
+  {
+    "chunk_id": "rbi_beware_p037_c002_df16bd2f",
+    "content": "➢ Quick Response (QR) code: The QR Code is type of a two -dimensional bar code. It \nconsists of black squares arranged in a square grid on a white background. Imaging \ndevices such as smartphone cameras can be used to read and interpret these codes. QR \ncode contains information about the payee and is used to facilitate mobile payments at the \npoint-of-sale by debiting the customers’ account. \n➢ Remote Access: It refers to luring customer to download an application on their mobile \nphone / computer which is able to access all the customers’ data on that customer device.",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 37,
+    "character_count": 576
+  },
+  {
+    "chunk_id": "rbi_beware_p038_c000_2ada3bdf",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n35 \n \n \n \n \n➢ UPI:  Unified Payment Interface is a platform that allows transfer of money from one bank \n/ wallet account to other using a mobile phone which has access to the Internet.  Once a \ncustomer registers for UPI with the bank, a unique virtual identifier is created and mapped \nto the customer’s mobile phone to initiate the payment. It uses authentication in the form \nof UPI-PIN, which is CONFIDENTIAL and should not be shared with anyone.  \n➢ Vishing:  It refers to phone calls pretending to be from bank / non-bank e-wallet providers \n/ telecom service providers luring customers into sharing confidential details in the pretext \nof KYC-updation, unblocking of account / SIM-card, crediting debited amount, etc. \n➢ Wallet:  A wallet is like an account which can be used for purchase of goods and services",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 38,
+    "character_count": 954
+  },
+  {
+    "chunk_id": "rbi_beware_p038_c001_f6b49d7d",
+    "content": "of KYC-updation, unblocking of account / SIM-card, crediting debited amount, etc. \n➢ Wallet:  A wallet is like an account which can be used for purchase of goods and services \nagainst the stored value in it. A wallet can be virtual (e.g. mobile wallet) or physical (prepaid \ncards). \n \n**********",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 38,
+    "character_count": 296
+  },
+  {
+    "chunk_id": "rbi_beware_p039_c000_319fd252",
+    "content": "Office of RBI Ombudsman \n                                                                              https://cms.rbi.org.in/      \n  \n36",
+    "source": "rbi_beware.pdf",
+    "source_url": "https://www.rbi.org.in/commonman/Upload/english/Content/PDFs/English%20BEAWARE.pdf",
+    "page_number": 39,
+    "character_count": 138
+  }
+]
