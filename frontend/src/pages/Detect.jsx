@@ -7,6 +7,7 @@ import EmailInput from '../components/detection/EmailInput';
 import UrlInput from '../components/detection/UrlInput';
 import DetectionExamples from '../components/detection/DetectionExamples';
 import DetectionResult from '../components/detection/DetectionResult';
+import ThreatExplanation from '../components/detection/rag/ThreatExplanation';
 import GmailImportCard from '../components/detection/GmailImportCard';
 import GmailAnalysisProgress from '../components/detection/GmailAnalysisProgress';
 import Card from '../components/common/Card';
@@ -42,15 +43,17 @@ export default function Detect() {
 
   // Isolated per-channel detection states: 'idle' | 'loading' | 'success' | 'error'
   const [channelStates, setChannelStates] = useState({
-    message: { status: 'idle', result: null, error: '' },
-    email: { status: 'idle', result: null, error: '' },
-    url: { status: 'idle', result: null, error: '' },
+    message: { status: 'idle', result: null, error: '', scanContext: null, scanKey: 0 },
+    email: { status: 'idle', result: null, error: '', scanContext: null, scanKey: 0 },
+    url: { status: 'idle', result: null, error: '', scanContext: null, scanKey: 0 },
   });
 
   const currentChannelState = channelStates[activeTab] || {
     status: 'idle',
     result: null,
     error: '',
+    scanContext: null,
+    scanKey: 0,
   };
 
   // Handle OAuth redirect return from Google
@@ -183,14 +186,24 @@ export default function Detect() {
       content_type = 'url';
     }
 
+    const usedDL = activeTab === 'email' && emailModel === 'dl' && !isDLDisabled;
+    const detectionMethod = usedDL ? 'dl' : 'ml';
+    const nextScanKey = Date.now();
+
     setChannelStates((prev) => ({
       ...prev,
-      [activeTab]: { status: 'loading', result: null, error: '' },
+      [activeTab]: {
+        status: 'loading',
+        result: null,
+        error: '',
+        scanContext: null,
+        scanKey: nextScanKey,
+      },
     }));
 
     try {
       let response;
-      if (activeTab === 'email' && emailModel === 'dl' && !isDLDisabled) {
+      if (usedDL) {
         response = await detectEmailDL({ content });
       } else {
         response = await detectScam({
@@ -200,7 +213,18 @@ export default function Detect() {
       }
       setChannelStates((prev) => ({
         ...prev,
-        [activeTab]: { status: 'success', result: response, error: '' },
+        [activeTab]: {
+          status: 'success',
+          result: response,
+          error: '',
+          scanContext: {
+            content,
+            content_type,
+            detection_method: detectionMethod,
+            scan_id: Number.isInteger(response?.id) ? response.id : null,
+          },
+          scanKey: nextScanKey,
+        },
       }));
     } catch (err) {
       console.warn('Backend API error:', err?.message);
@@ -223,7 +247,7 @@ export default function Detect() {
   const handleReset = () => {
     setChannelStates((prev) => ({
       ...prev,
-      [activeTab]: { status: 'idle', result: null, error: '' },
+      [activeTab]: { status: 'idle', result: null, error: '', scanContext: null, scanKey: Date.now() },
     }));
     if (activeTab === 'message') setMessageText('');
     if (activeTab === 'email') {
@@ -474,6 +498,14 @@ export default function Detect() {
           />
         </div>
       </div>
+
+      {/* Full-Width On-Demand AI Threat Explanation (keeps 2-column workspace balanced) */}
+      {currentChannelState.status === 'success' && currentChannelState.scanContext && (
+        <ThreatExplanation
+          key={`${activeTab}-${currentChannelState.scanKey}`}
+          scanContext={currentChannelState.scanContext}
+        />
+      )}
 
       {/* Quick History Log Banner */}
       {!(activeTab === 'email' && emailSource === 'gmail') && (
