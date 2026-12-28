@@ -14,6 +14,7 @@ from app.routers import admin as admin_router
 from app.routers import auth as auth_router
 from app.routers import detections as detections_router
 from app.routers import gmail as gmail_router
+from app.routers import rag as rag_router
 from app.schemas import DetectionRequest, DetectionResponse
 from app.services.auth_service import get_optional_current_user
 from app.services.unified_detector import detect_unified
@@ -57,6 +58,10 @@ TAGS_METADATA = [
     {
         "name": "Gmail Integration",
         "description": "Secure Gmail OAuth 2.0 connection and read-only email import for threat analysis.",
+    },
+    {
+        "name": "RAG Explanations",
+        "description": "Grounded, citation-verified Gemini explanations backed by Supabase pgvector cybersecurity documents.",
     },
 ]
 
@@ -120,6 +125,7 @@ app.include_router(auth_router.router)
 app.include_router(detections_router.router)
 app.include_router(gmail_router.router)
 app.include_router(admin_router.router)
+app.include_router(rag_router.router)
 
 
 @app.exception_handler(Exception)
