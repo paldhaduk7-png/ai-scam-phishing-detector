@@ -16,6 +16,10 @@ _EXPORTS = {
     "get_document_count": "app.services.rag.vector_store",
     "retrieve_documents": "app.services.rag.retriever",
     "format_retrieved_context": "app.services.rag.retriever",
+    "get_gemini_model": "app.services.rag.rag_chain",
+    "build_rag_chain": "app.services.rag.rag_chain",
+    "generate_threat_explanation": "app.services.rag.rag_chain",
+    "redact_sensitive_info": "app.services.rag.rag_chain",
 }
 
 __all__ = list(_EXPORTS.keys())
