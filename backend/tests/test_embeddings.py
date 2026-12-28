@@ -69,11 +69,12 @@ def test_similar_cybersecurity_sentences_have_higher_similarity():
 
 def test_build_knowledge_base_embeddings_matches_chunks():
     chunks = json.loads(DEFAULT_CHUNKS_FILE.read_text(encoding="utf-8"))
-    embeddings, metadata_records, _truncated = build_knowledge_base_embeddings(
+    embeddings, metadata_records, truncated = build_knowledge_base_embeddings(
         chunks_file=DEFAULT_CHUNKS_FILE,
         embeddings_file=DEFAULT_EMBEDDINGS_FILE,
         metadata_file=DEFAULT_METADATA_FILE,
     )
+    assert truncated == [], f"Expected zero truncated chunks, got: {truncated}"
 
     assert DEFAULT_EMBEDDINGS_FILE.is_file()
     assert DEFAULT_METADATA_FILE.is_file()

@@ -73,11 +73,16 @@ def load_embedding_model(
         _cached_model = model
         _cached_model_name = model_name
         elapsed = time.perf_counter() - start
+        dim = (
+            model.get_embedding_dimension()
+            if hasattr(model, "get_embedding_dimension")
+            else model.get_sentence_embedding_dimension()
+        )
         logger.info(
             "Embedding model loaded in %.2fs | max_seq_length=%s | dim=%s",
             elapsed,
             getattr(model, "max_seq_length", "unknown"),
-            model.get_sentence_embedding_dimension(),
+            dim,
         )
         return _cached_model
 

@@ -272,23 +272,39 @@
     "character_count": 905
   },
   {
-    "chunk_id": "cert_in_digital_safety_p018_c000_a9ce1543",
-    "content": "Check CERT-In's latest\nadvisories at:\nhttps://www.cert-\nin.org.in/s2cMainServlet?\npageid=PUBADVLIST \nCheck CERT-In's latest\nvulnerabilities notes at:\nhttps://www.cert-\nin.org.in/s2cMainServle\nt?pageid=VLNLIST \nGuidelines for Secure Application Design, Development,\nImplementation & Operations:\nhttps://www.cert-in.org.in/PDF/\nApplication_Security_Guidelines.pdf \nAwareness Booklets:\nhttps://www.cert-in.org.in/AwarenessBooklets.jsp\nGuidelines on Information Security Practices for\nGovernment Entities:\nhttps://www.cert-in.org.in/PDF/guidelinesgovtentities.pdf\nTechnical Guidelines on SOFTWARE BILL OF MATERIALS\n(SBOM):\nhttps://www.cert-in.org.in/PDF/SBOM_Guidelines.pdf\n18\nSecurity Tools\nhttps://www.csk.gov.in/security-tools.html\nAWARENESS MATERIALS\ncsk@cert-in.org.in\nAnnouncements\nhttps://www.csk.gov.in/announcements/index.html\nCERT-In’s Digital Safety\nCompass Handbook",
+    "chunk_id": "cert_in_digital_safety_p018_c000_da34c9b7",
+    "content": "Check CERT-In's latest\nadvisories at:\nhttps://www.cert-\nin.org.in/s2cMainServlet?\npageid=PUBADVLIST \nCheck CERT-In's latest\nvulnerabilities notes at:\nhttps://www.cert-\nin.org.in/s2cMainServle\nt?pageid=VLNLIST \nGuidelines for Secure Application Design, Development,\nImplementation & Operations:\nhttps://www.cert-in.org.in/PDF/\nApplication_Security_Guidelines.pdf \nAwareness Booklets:\nhttps://www.cert-in.org.in/AwarenessBooklets.jsp\nGuidelines on Information Security Practices for\nGovernment Entities:\nhttps://www.cert-in.org.in/PDF/guidelinesgovtentities.pdf\nTechnical Guidelines on SOFTWARE BILL OF MATERIALS\n(SBOM):\nhttps://www.cert-in.org.in/PDF/SBOM_Guidelines.pdf\n18\nSecurity Tools\nhttps://www.csk.gov.in/security-tools.html",
     "source": "cert_in_digital_safety.pdf",
     "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
     "page_number": 18,
-    "character_count": 873
+    "character_count": 730
   },
   {
-    "chunk_id": "cert_in_digital_safety_p019_c000_7ab058c6",
-    "content": "Information Desk\nPhone: +91-11-24368551\nFax: +91-11-24368546\n24X7 Incident Response Help Desk\n +91-11-24368572\nToll Free Phone: +91-1800-11-4949  \nToll Free Fax: +91-1800-11-6969\nTraining/Awareness\nTel: +91-11-22902600 Ext: 1012\nIndian Computer Emergency Response Team\nGovernment of India, Ministry of Electronics and\nInformation Technology, \nElectronics Niketan, 6, CGO Complex, Lodhi Road,\nNew Delhi-110003\nhttps://www.cert-in.org.in https://www.csk.gov.in\n@cert_india\nFOLLOW US ON\n@IndianCERT\nFOR REPORTING CYBER\nSECURITY INCIDENTS TO 24/7\nINCIDENT RESPONSE HELP\nDESK\nincident@cert-in.org.in\nFOR QUERIES RELATED TO\nBOTNET CLEANING\nINITIATIVE\ncsk@cert-in.org.in\nFOR INDUSTRY &\nACADEMIA\nCOLLABORATION\ncollaboration@cert-in.org.in\nFOR REPORTING CYBER\nSECURITY VULNERABILITIES\nvdisclose@cert-in.org.in\nCERT-IN \nINFORMATION DESK\ninfo@cert-in.org.in\nsubscribe@cert-in.org.in\nadvisory@cert-in.org.in \nFOR TRAININGS/\nAWARENESS PROGRAMMES\ntraining@cert-in.org.in\nFor Reporting Cyber Fraud &\nCrime to I4C:",
+    "chunk_id": "cert_in_digital_safety_p018_c001_d28f70b0",
+    "content": "www.cert-in.org.in/PDF/SBOM_Guidelines.pdf\n18\nSecurity Tools\nhttps://www.csk.gov.in/security-tools.html\nAWARENESS MATERIALS\ncsk@cert-in.org.in\nAnnouncements\nhttps://www.csk.gov.in/announcements/index.html\nCERT-In’s Digital Safety\nCompass Handbook",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 18,
+    "character_count": 246
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p019_c000_8f292e2a",
+    "content": "Information Desk\nPhone: +91-11-24368551\nFax: +91-11-24368546\n24X7 Incident Response Help Desk\n +91-11-24368572\nToll Free Phone: +91-1800-11-4949  \nToll Free Fax: +91-1800-11-6969\nTraining/Awareness\nTel: +91-11-22902600 Ext: 1012\nIndian Computer Emergency Response Team\nGovernment of India, Ministry of Electronics and\nInformation Technology, \nElectronics Niketan, 6, CGO Complex, Lodhi Road,\nNew Delhi-110003\nhttps://www.cert-in.org.in https://www.csk.gov.in\n@cert_india\nFOLLOW US ON\n@IndianCERT\nFOR REPORTING CYBER\nSECURITY INCIDENTS TO 24/7\nINCIDENT RESPONSE HELP\nDESK\nincident@cert-in.org.in\nFOR QUERIES RELATED TO\nBOTNET CLEANING\nINITIATIVE\ncsk@cert-in.org.in\nFOR INDUSTRY &\nACADEMIA\nCOLLABORATION\ncollaboration@cert-in.org.in\nFOR REPORTING CYBER\nSECURITY VULNERABILITIES\nvdisclose@cert-in",
     "source": "cert_in_digital_safety.pdf",
     "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
     "page_number": 19,
-    "character_count": 998
+    "character_count": 793
   },
   {
-    "chunk_id": "cert_in_digital_safety_p019_c001_5f0fa12c",
+    "chunk_id": "cert_in_digital_safety_p019_c001_8e4af131",
+    "content": "cert-in.org.in\nFOR INDUSTRY &\nACADEMIA\nCOLLABORATION\ncollaboration@cert-in.org.in\nFOR REPORTING CYBER\nSECURITY VULNERABILITIES\nvdisclose@cert-in.org.in\nCERT-IN \nINFORMATION DESK\ninfo@cert-in.org.in\nsubscribe@cert-in.org.in\nadvisory@cert-in.org.in \nFOR TRAININGS/\nAWARENESS PROGRAMMES\ntraining@cert-in.org.in\nFor Reporting Cyber Fraud &\nCrime to I4C:",
+    "source": "cert_in_digital_safety.pdf",
+    "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",
+    "page_number": 19,
+    "character_count": 349
+  },
+  {
+    "chunk_id": "cert_in_digital_safety_p019_c002_4e1fbd61",
     "content": "CERT-IN \nINFORMATION DESK\ninfo@cert-in.org.in\nsubscribe@cert-in.org.in\nadvisory@cert-in.org.in \nFOR TRAININGS/\nAWARENESS PROGRAMMES\ntraining@cert-in.org.in\nFor Reporting Cyber Fraud &\nCrime to I4C:\nhttps://www.cybercrime.gov.in/\nor call 1930\n19\nCERT-In’s Digital Safety\nCompass Handbook",
     "source": "cert_in_digital_safety.pdf",
     "source_url": "https://www.cert-in.org.in/PDF/CSH_Booklet25.pdf",

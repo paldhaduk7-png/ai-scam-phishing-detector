@@ -115,3 +115,46 @@ def test_build_knowledge_base_chunks_real_documents():
         sources.add(item["source"])
 
     assert sources == set(SOURCE_URLS.keys())
+
+
+def test_token_aware_splitting_respects_max_tokens_and_preserves_content():
+    from app.services.rag.text_splitter import DEFAULT_MAX_TOKENS, load_tokenizer
+
+    tokenizer = load_tokenizer()
+    # Build text with >256 tokens (short punctuation/URL-like tokens trigger MiniLM overflow)
+    dense_text = " ".join(f"https://bank-{i}.example.org/kyc?otp={i}" for i in range(40))
+    docs = [
+        Document(
+            page_content=dense_text,
+            metadata={"source": "cert_in_digital_safety.pdf", "page": 17, "page_number": 18},
+        )
+    ]
+
+    full_token_len = len(tokenizer(dense_text, add_special_tokens=True, truncation=False)["input_ids"])
+    assert full_token_len > 256
+
+    chunks = split_documents(docs, max_tokens=DEFAULT_MAX_TOKENS, token_overlap=40)
+    assert len(chunks) >= 2
+    for chunk in chunks:
+        tok_len = len(tokenizer(chunk.page_content, add_special_tokens=True, truncation=False)["input_ids"])
+        assert tok_len <= DEFAULT_MAX_TOKENS, f"Chunk exceeds {DEFAULT_MAX_TOKENS} tokens: {tok_len}"
+        assert chunk.metadata["source"] == "cert_in_digital_safety.pdf"
+        assert chunk.metadata["page_number"] == 18
+
+    # Every marker in the original text must appear in at least one chunk
+    combined = "\n".join(c.page_content for c in chunks)
+    for i in range(40):
+        assert f"https://bank-{i}.example.org/kyc?otp={i}" in combined
+
+
+def test_knowledge_base_chunks_all_fit_within_model_max_tokens():
+    from app.services.rag.text_splitter import DEFAULT_MAX_TOKENS, load_tokenizer
+
+    tokenizer = load_tokenizer()
+    data = json.loads(DEFAULT_CHUNKS_FILE.read_text(encoding="utf-8"))
+    for item in data:
+        tok_len = len(tokenizer(item["content"], add_special_tokens=True, truncation=False)["input_ids"])
+        assert tok_len <= DEFAULT_MAX_TOKENS, (
+            f"Chunk {item['chunk_id']} has {tok_len} tokens (> {DEFAULT_MAX_TOKENS})"
+        )
+        assert tok_len <= 256
