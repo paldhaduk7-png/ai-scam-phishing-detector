@@ -149,7 +149,9 @@ ScamShield provides comprehensive authentication and identity management:
 | **Traditional ML** | **Scikit-Learn & XGBoost** | TF-IDF vectorization, LinearSVC, and gradient-boosted decision trees |
 | **Deep Learning** | **TensorFlow / Keras** | Bidirectional LSTM neural network and sequence tokenization |
 | **Serialization** | **Joblib & Pickle** | Model persistence and runtime pipeline loading |
-| **Testing** | **Pytest & HTTPX** | Automated unit and integration test suite |
+| **RAG & Vector Store** | **LangChain LCEL, Sentence Transformers & Supabase `pgvector`** | Local `all-MiniLM-L6-v2` 384-dim embeddings, cosine similarity retrieval, and token-aware PDF chunking |
+| **Grounded Explanations** | **Google Gemini (`gemini-3.5-flash-lite`)** | On-demand structured threat explanations grounded in official CERT-In & RBI PDFs |
+| **Testing** | **Pytest, HTTPX & Node Test Runner** | Automated unit, regression, and optional live integration test suites |
 | **Code Quality** | **Oxlint** | High-performance frontend JavaScript/JSX linter |
 
 ---
@@ -279,6 +281,32 @@ ai-scam-phishing-detector/
 
 ---
 
+## 🧠 RAG Threat Explanation Pipeline
+
+ScamShield includes an optional, on-demand **Retrieval-Augmented Generation (RAG)** pipeline that explains existing ML/DL verdicts using official cybersecurity publications (**CERT-In** and **RBI**):
+
+1. **Knowledge Base (`backend/knowledge_base/`)**:
+   - `documents/cert_in_digital_safety.pdf` (CERT-In Digital Safety Booklet)
+   - `documents/ai_phishing_guide.pdf` (CERT-In AI Awareness Guide)
+   - `documents/rbi_beware.pdf` (RBI BE(A)WARE Booklet)
+2. **Document Loading (`document_loader.py`)**: Extracts page-by-page text via `PyPDFLoader`, skips empty pages, and preserves source/page metadata.
+3. **Token-Aware Chunking (`text_splitter.py`)**: `RecursiveCharacterTextSplitter` (`chunk_size=1000`, `chunk_overlap=200`) + secondary MiniLM tokenizer splitting (`max_tokens=240`, `token_overlap=40`) producing **110 chunks** with deterministic unique `chunk_id`s.
+4. **Embeddings (`embeddings.py`)**: `sentence-transformers/all-MiniLM-L6-v2` on CPU producing normalized **384-dimensional** `float32` vectors (`0` truncated chunks).
+5. **Vector Store (`vector_store.py`)**: Upserts chunks idempotently into Supabase PostgreSQL **`public.rag_documents`** (`VECTOR(384)`, RLS enabled, `ON CONFLICT (chunk_id) DO UPDATE`).
+6. **Semantic Retriever (`retriever.py`)**: Parameterized `pgvector` cosine similarity search (`1 - (embedding <=> query_embedding)`), `top_k=5`, `min_similarity=0.40`.
+7. **Grounded Gemini Chain (`rag_chain.py`)**: LangChain LCEL pipeline using `gemini-3.5-flash-lite` with sensitive-data redaction, untrusted-data prompt fencing, structured Pydantic output, and server-side citation verification.
+8. **FastAPI & React Integration (`routers/rag.py`, `ThreatExplanation.jsx`)**: On-demand explanation button beneath detection verdicts with rate limiting (`5/min` guest, `20/min` authenticated), concurrency semaphore (`4`), request cancellation (`AbortController`), plain-text rendering, and trusted HTTPS allowlist for PDF citation links.
+
+### RAG Endpoints
+
+| Method | Endpoint | Auth Required | Description |
+| :--- | :--- | :---: | :--- |
+| `POST` | `/api/v1/rag/explain` | Optional | Generate grounded explanation for raw `content` + `content_type` (ML or email DL) or an authenticated user's own `scan_id`. Never creates duplicate scan history rows. |
+| `GET` | `/api/v1/rag/health` | No | Lightweight health check for Gemini config and `pgvector` connectivity (never makes paid Gemini calls). |
+| `GET` | `/api/v1/rag/status` | **Admin only** | Detailed `pgvector` table, RLS, document count, and rate-limit status. |
+
+---
+
 ## 🧠 ML / DL Models
 
 | Channel | Model Engine | Pipeline Artifact | Key Features & Architecture |
@@ -363,6 +391,10 @@ ScamShield uses environment variables for all sensitive configuration. **Never c
 | `CLOUDINARY_CLOUD_NAME` | No | `your_cloud_name` | Cloudinary cloud identifier for profile avatar storage |
 | `CLOUDINARY_API_KEY` | No | `your_api_key` | Cloudinary API Key |
 | `CLOUDINARY_API_SECRET` | No | `your_api_secret` | Cloudinary API Secret |
+| `DISABLE_DL` | No | `false` | Set `true` on memory-constrained hosts to disable Bi-LSTM |
+| `GOOGLE_API_KEY` | No | `your_gemini_api_key_here` | Optional Gemini API key for on-demand RAG explanations |
+| `GEMINI_MODEL` | No | `gemini-3.5-flash-lite` | Gemini model name used by the RAG chain |
+| `RAG_DATABASE_URL` | No | `postgresql://postgres.<ref>:<pass>@aws-0-<region>.pooler.supabase.com:5432/postgres` | Optional Supabase PostgreSQL (`pgvector`) URL for RAG |
 
 ### Frontend Configuration (`frontend/.env`)
 
