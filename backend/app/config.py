@@ -155,11 +155,18 @@ class Settings:
 
         # Gemini / RAG Configuration (optional; ML/DL detection works without it)
         self.google_api_key: Optional[str] = (os.getenv("GOOGLE_API_KEY") or "").strip() or None
+        raw_rag_db_url = (os.getenv("RAG_DATABASE_URL") or "").strip().strip("'").strip('"')
+        self.rag_database_url: Optional[str] = raw_rag_db_url or None
 
     @property
     def is_gemini_configured(self) -> bool:
         """Returns True if a non-empty Gemini API key is configured."""
         return bool(self.google_api_key)
+
+    @property
+    def is_rag_db_configured(self) -> bool:
+        """Returns True if RAG_DATABASE_URL is configured."""
+        return bool(self.rag_database_url)
 
 
 # Singleton application settings instance

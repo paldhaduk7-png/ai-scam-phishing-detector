@@ -1,17 +1,27 @@
-"""RAG service utilities for ScamShield."""
+"""RAG service utilities for ScamShield (lazy exports)."""
 
-from app.services.rag.document_loader import load_pdf_documents
-from app.services.rag.embeddings import (
-    generate_embeddings,
-    generate_query_embedding,
-    load_embedding_model,
-)
-from app.services.rag.text_splitter import split_documents
+from importlib import import_module
+from typing import Any
 
-__all__ = [
-    "load_pdf_documents",
-    "split_documents",
-    "load_embedding_model",
-    "generate_embeddings",
-    "generate_query_embedding",
-]
+_EXPORTS = {
+    "load_pdf_documents": "app.services.rag.document_loader",
+    "split_documents": "app.services.rag.text_splitter",
+    "load_embedding_model": "app.services.rag.embeddings",
+    "generate_embeddings": "app.services.rag.embeddings",
+    "generate_query_embedding": "app.services.rag.embeddings",
+    "get_rag_engine": "app.services.rag.vector_store",
+    "verify_database_connection": "app.services.rag.vector_store",
+    "validate_vector_table": "app.services.rag.vector_store",
+    "upload_embeddings": "app.services.rag.vector_store",
+    "get_document_count": "app.services.rag.vector_store",
+}
+
+__all__ = list(_EXPORTS.keys())
+
+
+def __getattr__(name: str) -> Any:
+    module_name = _EXPORTS.get(name)
+    if module_name is None:
+        raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
+    module = import_module(module_name)
+    return getattr(module, name)
