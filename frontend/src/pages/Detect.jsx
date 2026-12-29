@@ -351,9 +351,6 @@ export default function Detect() {
             {/* Segmented Channel Selection Tabs */}
             <div className="flex items-center justify-between pb-2 border-b border-slate-100 dark:border-slate-800">
               <DetectionTabs activeTab={activeTab} onChange={handleTabChange} />
-              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500 hidden sm:block font-mono">
-                {activeTab}
-              </span>
             </div>
 
             {/* Input Form Rendered by Active Tab */}
