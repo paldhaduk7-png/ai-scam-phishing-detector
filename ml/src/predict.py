@@ -241,7 +241,7 @@ def predict_url(url: str) -> Dict[str, Any]:
 
     try:
         parsed = urlparse(normalized_url)
-        netloc = (parsed.netloc or "").lower().split(":")[0]
+        netloc = (parsed.hostname or "").lower()
         path = parsed.path.lower()
         query = parsed.query.lower()
         full_path = path + ("?" + query if query else "")
@@ -250,6 +250,17 @@ def predict_url(url: str) -> Dict[str, Any]:
         path = ""
         query = ""
         full_path = ""
+
+    # Reject malformed URLs with no hostname instead of passing "https://www." to XGBoost
+    if not netloc:
+        return {
+            "error": "Invalid URL: must include a valid domain name or IP address.",
+            "predicted_label": None,
+            "classification": "Unknown",
+            "score": None,
+            "risk_percentage": 0.0,
+            "is_phishing": False
+        }
 
     # Local development / loopback addresses are inherently safe
     if netloc in LOCAL_HOSTNAMES or cleaned.split("/")[0].split(":")[0] in LOCAL_HOSTNAMES:
