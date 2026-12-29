@@ -13,6 +13,7 @@ import {
   Shield,
   Star,
   Settings,
+  ArrowLeft,
 } from 'lucide-react';
 import { toast } from 'sonner';
 import { logoutUser } from '../../store/slices/authSlice';
@@ -86,23 +87,15 @@ export default function TopHeader({ onToggleSidebar, title: _title }) {
               <Menu className="w-5 h-5" />
             </button>
 
-            {/* System Status Indicator Badge */}
-            <div
-              className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full bg-emerald-50/80 dark:bg-emerald-950/40 border border-emerald-200/70 dark:border-emerald-800/60 shadow-2xs select-none cursor-default"
-              role="status"
-              aria-label="System status: All Systems Operational"
+            {/* Back to Home Link */}
+            <Link
+              to="/"
+              className="inline-flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl bg-slate-100/80 dark:bg-slate-800/70 hover:bg-blue-50 dark:hover:bg-blue-950/50 border border-slate-200/80 dark:border-slate-700/80 hover:border-blue-300 dark:hover:border-blue-800 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:text-blue-600 dark:hover:text-blue-400 transition-all shadow-2xs"
             >
-              <span className="relative flex h-2 w-2 shrink-0">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
-              </span>
-              <span className="text-xs font-semibold text-emerald-800 dark:text-emerald-300 tracking-tight whitespace-nowrap hidden sm:inline">
-                All Systems Operational
-              </span>
-              <span className="text-xs font-semibold text-emerald-800 dark:text-emerald-300 tracking-tight whitespace-nowrap sm:hidden">
-                Online
-              </span>
-            </div>
+              <ArrowLeft className="w-3.5 h-3.5 shrink-0" />
+              <span className="whitespace-nowrap hidden sm:inline">Back to Home</span>
+              <span className="whitespace-nowrap sm:hidden">Home</span>
+            </Link>
           </div>
 
           {/* Right Section: Theme Toggle + Notifications + User Profile Area */}
