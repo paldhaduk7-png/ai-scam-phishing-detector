@@ -12,14 +12,14 @@ echo.
 
 :: 1. Launch Backend (FastAPI / Uvicorn)
 echo [1/2] Launching Backend on http://localhost:8000 ...
-if exist "%ROOT_DIR%backend\venv\Scripts\activate.bat" (
-    start "AI Scam Detector - Backend" cmd /k "cd /d "%ROOT_DIR%backend" && call "%ROOT_DIR%backend\venv\Scripts\activate.bat" && set "PYTHONPATH=%ROOT_DIR%;%%PYTHONPATH%%" && uvicorn app.main:app --reload"
-) else if exist "%ROOT_DIR%backend\.venv\Scripts\activate.bat" (
-    start "AI Scam Detector - Backend" cmd /k "cd /d "%ROOT_DIR%backend" && call "%ROOT_DIR%backend\.venv\Scripts\activate.bat" && set "PYTHONPATH=%ROOT_DIR%;%%PYTHONPATH%%" && uvicorn app.main:app --reload"
-) else if exist "%ROOT_DIR%venv\Scripts\activate.bat" (
-    start "AI Scam Detector - Backend" cmd /k "cd /d "%ROOT_DIR%backend" && call "%ROOT_DIR%venv\Scripts\activate.bat" && set "PYTHONPATH=%ROOT_DIR%;%%PYTHONPATH%%" && uvicorn app.main:app --reload"
-) else if exist "%ROOT_DIR%.venv\Scripts\activate.bat" (
-    start "AI Scam Detector - Backend" cmd /k "cd /d "%ROOT_DIR%backend" && call "%ROOT_DIR%.venv\Scripts\activate.bat" && set "PYTHONPATH=%ROOT_DIR%;%%PYTHONPATH%%" && uvicorn app.main:app --reload"
+if exist "%ROOT_DIR%backend\venv\Scripts\python.exe" (
+    start "AI Scam Detector - Backend" cmd /k "cd /d "%ROOT_DIR%backend" && set "PYTHONPATH=%ROOT_DIR%;%%PYTHONPATH%%" && "%ROOT_DIR%backend\venv\Scripts\python.exe" -m uvicorn app.main:app --reload"
+) else if exist "%ROOT_DIR%backend\.venv\Scripts\python.exe" (
+    start "AI Scam Detector - Backend" cmd /k "cd /d "%ROOT_DIR%backend" && set "PYTHONPATH=%ROOT_DIR%;%%PYTHONPATH%%" && "%ROOT_DIR%backend\.venv\Scripts\python.exe" -m uvicorn app.main:app --reload"
+) else if exist "%ROOT_DIR%venv\Scripts\python.exe" (
+    start "AI Scam Detector - Backend" cmd /k "cd /d "%ROOT_DIR%backend" && set "PYTHONPATH=%ROOT_DIR%;%%PYTHONPATH%%" && "%ROOT_DIR%venv\Scripts\python.exe" -m uvicorn app.main:app --reload"
+) else if exist "%ROOT_DIR%.venv\Scripts\python.exe" (
+    start "AI Scam Detector - Backend" cmd /k "cd /d "%ROOT_DIR%backend" && set "PYTHONPATH=%ROOT_DIR%;%%PYTHONPATH%%" && "%ROOT_DIR%.venv\Scripts\python.exe" -m uvicorn app.main:app --reload"
 ) else (
     start "AI Scam Detector - Backend" cmd /k "cd /d "%ROOT_DIR%backend" && set "PYTHONPATH=%ROOT_DIR%;%%PYTHONPATH%%" && uvicorn app.main:app --reload"
 )
