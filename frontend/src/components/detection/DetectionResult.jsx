@@ -15,6 +15,7 @@ import {
   Clock,
   ArrowRight,
   Mail,
+  Globe,
 } from 'lucide-react';
 
 /**
@@ -403,6 +404,34 @@ export default function DetectionResult({
               )}
             </div>
           </div>
+
+          {/* URL Reachability Notice (when website does not exist, is unreachable, or confirmed online) */}
+          {channel === 'url' && result.is_accessible === false && (
+            <div className="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800/70 flex items-start gap-2.5 text-xs text-rose-900 dark:text-rose-200">
+              <AlertTriangle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0 mt-0.5" />
+              <div className="space-y-0.5">
+                <p className="font-bold">
+                  {result.reachability_status === 'dns_not_found'
+                    ? 'Website Not Found / Domain Does Not Exist'
+                    : result.reachability_status === 'timeout'
+                    ? 'Website Timed Out / Unreachable'
+                    : 'Website Not Accessible'}
+                </p>
+                {result.reachability_message && (
+                  <p className="text-rose-800/90 dark:text-rose-300/90 leading-snug">
+                    {result.reachability_message}
+                  </p>
+                )}
+              </div>
+            </div>
+          )}
+
+          {channel === 'url' && result.is_accessible === true && (
+            <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200/80 dark:border-emerald-800/60 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+              <Globe className="w-3.5 h-3.5" />
+              <span>Website Reachable</span>
+            </div>
+          )}
 
           {/* Email Specific Header (Subject & Sender metadata if available) */}
           {(result.subject || result.sender) && (
