@@ -52,29 +52,15 @@ export default function PublicNavbar() {
           <Link to="/" className={linkClass('/')}>
             Home
           </Link>
+          <a
+            href="/#features"
+            className="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
+          >
+            Features
+          </a>
           <Link to="/about" className={linkClass('/about')}>
             About
           </Link>
-          {isAuthenticated ? (
-            <>
-              <Link to="/dashboard" className={linkClass('/dashboard')}>
-                Dashboard
-              </Link>
-              <Link to="/history" className={linkClass('/history')}>
-                History
-              </Link>
-              <Link to="/profile" className={linkClass('/profile')}>
-                Profile
-              </Link>
-            </>
-          ) : (
-            <a
-              href="/#features"
-              className="text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-            >
-              Features
-            </a>
-          )}
         </nav>
 
         {/* Right CTA / Action Buttons + Theme Toggle */}
@@ -99,11 +85,11 @@ export default function PublicNavbar() {
           {isAuthenticated ? (
             <div className="flex items-center gap-2.5">
               <Button
-                variant="outline"
+                variant="primary"
                 size="sm"
                 onClick={() => navigate('/dashboard')}
                 icon={LayoutDashboard}
-                className="rounded-xl"
+                className="rounded-xl shadow-xs shadow-blue-600/25"
               >
                 Dashboard
               </Button>
@@ -178,6 +164,13 @@ export default function PublicNavbar() {
           >
             Home
           </Link>
+          <a
+            href="/#features"
+            onClick={() => setMobileMenuOpen(false)}
+            className="block px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60"
+          >
+            Features
+          </a>
           <Link
             to="/about"
             onClick={() => setMobileMenuOpen(false)}
@@ -186,28 +179,19 @@ export default function PublicNavbar() {
             About
           </Link>
           {isAuthenticated ? (
-            <>
-              <Link
-                to="/dashboard"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60"
+            <div className="pt-2 flex flex-col gap-2">
+              <Button
+                variant="primary"
+                size="sm"
+                icon={LayoutDashboard}
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  navigate('/dashboard');
+                }}
+                className="w-full rounded-xl shadow-xs shadow-blue-600/25"
               >
                 Dashboard
-              </Link>
-              <Link
-                to="/history"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60"
-              >
-                Detection History
-              </Link>
-              <Link
-                to="/profile"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60"
-              >
-                Profile Settings
-              </Link>
+              </Button>
               <button
                 type="button"
                 onClick={() => {
@@ -218,41 +202,32 @@ export default function PublicNavbar() {
               >
                 Sign Out ({user?.name || 'User'})
               </button>
-            </>
+            </div>
           ) : (
-            <>
-              <a
-                href="/#features"
-                onClick={() => setMobileMenuOpen(false)}
-                className="block px-3 py-2 rounded-xl text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60"
+            <div className="pt-2 flex flex-col gap-2">
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  navigate('/login');
+                }}
+                className="w-full rounded-xl"
               >
-                Features
-              </a>
-              <div className="pt-2 flex flex-col gap-2">
-                <Button
-                  variant="outline"
-                  size="sm"
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    navigate('/login');
-                  }}
-                  className="w-full rounded-xl"
-                >
-                  Sign In
-                </Button>
-                <Button
-                  variant="primary"
-                  size="sm"
-                  onClick={() => {
-                    setMobileMenuOpen(false);
-                    navigate('/register');
-                  }}
-                  className="w-full rounded-xl"
-                >
-                  Get Started
-                </Button>
-              </div>
-            </>
+                Sign In
+              </Button>
+              <Button
+                variant="primary"
+                size="sm"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  navigate('/register');
+                }}
+                className="w-full rounded-xl"
+              >
+                Get Started
+              </Button>
+            </div>
           )}
         </div>
       )}
