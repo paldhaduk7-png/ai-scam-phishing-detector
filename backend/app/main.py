@@ -18,6 +18,8 @@ from app.routers import rag as rag_router
 from app.schemas import DetectionRequest, DetectionResponse
 from app.services.auth_service import get_optional_current_user
 from app.services.unified_detector import detect_unified
+from app.services.email_validator import validate_email_for_analysis
+from app.services.message_validator import validate_message_for_analysis
 from app.services.url_validator import check_url_accessibility, validate_url_for_analysis
 from app.services.dl_detector import detect_email_dl
 # Reload trigger
@@ -279,6 +281,10 @@ def detect_threat(
         if request.content_type == "url":
             analysis_content = validate_url_for_analysis(request.content)
             reachability = check_url_accessibility(analysis_content)
+        elif request.content_type == "sms":
+            analysis_content = validate_message_for_analysis(request.content)
+        elif request.content_type == "email":
+            analysis_content = validate_email_for_analysis(request.content)
 
         result = detect_unified(analysis_content, request.content_type)
 
@@ -453,17 +459,18 @@ def detect_threat_dl(
         )
 
     try:
-        result = detect_email_dl(request.content)
+        analysis_content = validate_email_for_analysis(request.content)
+        result = detect_email_dl(analysis_content)
 
         try:
             subject_val = None
-            if request.content.startswith("Subject:"):
-                subject_val = request.content.split("\n", 1)[0].replace("Subject:", "").strip()[:500]
+            if analysis_content.startswith("Subject:"):
+                subject_val = analysis_content.split("\n", 1)[0].replace("Subject:", "").strip()[:500]
 
             record = Detection(
                 user_id=current_user.id if current_user else None,
                 input_type=request.content_type,
-                input_text=request.content,
+                input_text=analysis_content,
                 predicted_label=result.get("predicted_label"),
                 classification=result.get("classification"),
                 score=result.get("score"),
@@ -490,6 +497,12 @@ def detect_threat_dl(
         return DetectionResponse(**result)
     except HTTPException:
         raise
+    except ValueError as val_err:
+        logger.warning("Input validation error for detect/dl: %s", val_err)
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail=str(val_err)
+        ) from None
     except Exception as exc:
         logger.error("Deep Learning inference failure: %s", exc, exc_info=True)
         raise HTTPException(
