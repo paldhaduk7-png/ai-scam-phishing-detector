@@ -18,6 +18,7 @@ from app.routers import rag as rag_router
 from app.schemas import DetectionRequest, DetectionResponse
 from app.services.auth_service import get_optional_current_user
 from app.services.unified_detector import detect_unified
+from app.services.url_validator import check_url_accessibility, validate_url_for_analysis
 from app.services.dl_detector import detect_email_dl
 # Reload trigger
 
@@ -273,17 +274,22 @@ def detect_threat(
     - **Model**: Powered by lightweight, ultra-fast scikit-learn / XGBoost ML pipelines with TF-IDF vectorization.
     """
     try:
-        result = detect_unified(request.content, request.content_type)
+        analysis_content = request.content
+        if request.content_type == "url":
+            analysis_content = validate_url_for_analysis(request.content)
+            check_url_accessibility(analysis_content)
+
+        result = detect_unified(analysis_content, request.content_type)
 
         try:
             subject_val = None
-            if request.content_type == "email" and request.content.startswith("Subject:"):
-                subject_val = request.content.split("\n", 1)[0].replace("Subject:", "").strip()[:500]
+            if request.content_type == "email" and analysis_content.startswith("Subject:"):
+                subject_val = analysis_content.split("\n", 1)[0].replace("Subject:", "").strip()[:500]
 
             record = Detection(
                 user_id=current_user.id if current_user else None,
                 input_type=request.content_type,
-                input_text=request.content,
+                input_text=analysis_content,
                 predicted_label=result.get("predicted_label"),
                 classification=result.get("classification"),
                 score=result.get("score"),
