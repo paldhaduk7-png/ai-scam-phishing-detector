@@ -105,10 +105,15 @@ def test_detect_api_accepts_valid_url_and_calls_detector():
     from app.database import get_db
 
     app.dependency_overrides[get_db] = lambda: mock_db
+    fake_reachability = {
+        "is_accessible": True,
+        "status": "accessible",
+        "message": None,
+    }
     try:
         with (
-            patch("app.main.check_url_accessibility") as mock_check,
-            patch("app.main.detect_unified", return_value=fake_result) as mock_detect,
+            patch("app.main.check_url_accessibility", return_value=fake_reachability) as mock_check,
+            patch("app.main.detect_unified", return_value=dict(fake_result)) as mock_detect,
         ):
             response = client.post(
                 "/api/v1/detect",
@@ -118,55 +123,86 @@ def test_detect_api_accepts_valid_url_and_calls_detector():
         app.dependency_overrides.pop(get_db, None)
 
     assert response.status_code == 200
+    body = response.json()
+    assert body["is_accessible"] is True
+    assert body["reachability_status"] == "accessible"
+    assert body["is_phishing"] is False
     mock_check.assert_called_once_with("http://example.com/login")
     mock_detect.assert_called_once_with("http://example.com/login", "url")
     mock_db.add.assert_called_once()
     mock_db.commit.assert_called_once()
 
 
-def test_check_url_accessibility_rejects_unresolvable_domain():
+def test_check_url_accessibility_reports_unresolvable_domain():
     with patch("app.services.url_validator.socket.getaddrinfo", side_effect=socket.gaierror("NXDOMAIN")):
-        with pytest.raises(ValueError) as exc_info:
-            check_url_accessibility("https://pggggggg.com")
-    assert "pggggggg.com" in str(exc_info.value)
-    assert "not accessible" in str(exc_info.value).lower()
+        res = check_url_accessibility("https://pggggggg.com")
+    assert res["is_accessible"] is False
+    assert res["status"] == "dns_not_found"
+    assert "pggggggg.com" in res["message"]
 
 
-def test_detect_api_rejects_inaccessible_url_before_ml_and_db():
-    with (
-        patch("app.services.url_validator.socket.getaddrinfo", side_effect=socket.gaierror("NXDOMAIN")),
-        patch("app.main.detect_unified") as mock_detect,
-    ):
-        response = client.post(
-            "/api/v1/detect",
-            json={"content": "https://pggggggg.com", "content_type": "url"},
-        )
-    assert response.status_code == 400
-    assert "pggggggg.com" in response.json()["detail"].lower()
-    assert "not accessible" in response.json()["detail"].lower()
-    mock_detect.assert_not_called()
+def test_detect_api_analyzes_and_flags_nonexistent_url_as_phishing():
+    fake_ml_result = {
+        "predicted_label": 0,
+        "classification": "Safe / Legitimate URL",
+        "score": 0.05,
+        "score_type": "probability (predict_proba)",
+        "risk_percentage": 5.0,
+        "is_phishing": False,
+        "is_spam": None,
+        "error": None,
+    }
+    mock_db = MagicMock()
+    from app.database import get_db
+
+    app.dependency_overrides[get_db] = lambda: mock_db
+    try:
+        with (
+            patch("app.services.url_validator.socket.getaddrinfo", side_effect=socket.gaierror("NXDOMAIN")),
+            patch("app.main.detect_unified", return_value=fake_ml_result) as mock_detect,
+        ):
+            response = client.post(
+                "/api/v1/detect",
+                json={"content": "https://pggggggg.com", "content_type": "url"},
+            )
+    finally:
+        app.dependency_overrides.pop(get_db, None)
+
+    assert response.status_code == 200
+    body = response.json()
+    mock_detect.assert_called_once_with("https://pggggggg.com", "url")
+    assert body["is_phishing"] is True
+    assert body["predicted_label"] == 1
+    assert body["risk_percentage"] == 75.0
+    assert body["is_accessible"] is False
+    assert body["reachability_status"] == "dns_not_found"
+    assert "non-existent" in body["classification"].lower()
+    mock_db.add.assert_called_once()
+    mock_db.commit.assert_called_once()
 
 
-def test_check_url_accessibility_rejects_connect_error():
+def test_check_url_accessibility_reports_connect_error():
     fake_addr = [(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", 443))]
     with (
         patch("app.services.url_validator.socket.getaddrinfo", return_value=fake_addr),
         patch("app.services.url_validator.httpx.Client.head", side_effect=httpx.ConnectError("refused")),
     ):
-        with pytest.raises(ValueError) as exc_info:
-            check_url_accessibility("https://dead-host-example.com")
-    assert "not accessible" in str(exc_info.value).lower()
+        res = check_url_accessibility("https://dead-host-example.com")
+    assert res["is_accessible"] is False
+    assert res["status"] == "unreachable"
+    assert "not accessible" in res["message"].lower()
 
 
-def test_check_url_accessibility_rejects_connect_timeout():
+def test_check_url_accessibility_reports_connect_timeout():
     fake_addr = [(socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", 443))]
     with (
         patch("app.services.url_validator.socket.getaddrinfo", return_value=fake_addr),
         patch("app.services.url_validator.httpx.Client.head", side_effect=httpx.ConnectTimeout("timeout")),
     ):
-        with pytest.raises(ValueError) as exc_info:
-            check_url_accessibility("https://slow-host-example.com")
-    assert "timed out" in str(exc_info.value).lower()
+        res = check_url_accessibility("https://slow-host-example.com")
+    assert res["is_accessible"] is False
+    assert res["status"] == "timeout"
+    assert "timed out" in res["message"].lower()
 
 
 def test_check_url_accessibility_accepts_any_http_response():
@@ -176,7 +212,9 @@ def test_check_url_accessibility_accepts_any_http_response():
         patch("app.services.url_validator.socket.getaddrinfo", return_value=fake_addr),
         patch("app.services.url_validator.httpx.Client.head", return_value=fake_response),
     ):
-        check_url_accessibility("https://example.com")
+        res = check_url_accessibility("https://example.com")
+    assert res["is_accessible"] is True
+    assert res["status"] == "accessible"
 
 
 def test_check_url_accessibility_skips_private_ip_ssrf():
@@ -185,8 +223,10 @@ def test_check_url_accessibility_skips_private_ip_ssrf():
         patch("app.services.url_validator.socket.getaddrinfo", return_value=fake_addr),
         patch("app.services.url_validator.httpx.Client.head") as mock_head,
     ):
-        check_url_accessibility("https://internal.example.com")
+        res = check_url_accessibility("https://internal.example.com")
     mock_head.assert_not_called()
+    assert res["is_accessible"] is None
+    assert res["status"] == "skipped"
 
 
 def test_check_url_accessibility_bare_domain_falls_back_to_http():
@@ -198,7 +238,9 @@ def test_check_url_accessibility_bare_domain_falls_back_to_http():
             side_effect=[httpx.ConnectError("no tls"), MagicMock(status_code=200)],
         ) as mock_head,
     ):
-        check_url_accessibility("example.com")
+        res = check_url_accessibility("example.com")
+    assert res["is_accessible"] is True
+    assert res["status"] == "accessible"
     assert mock_head.call_count == 2
     assert mock_head.call_args_list[0].args[0] == "https://example.com"
     assert mock_head.call_args_list[1].args[0] == "http://example.com"

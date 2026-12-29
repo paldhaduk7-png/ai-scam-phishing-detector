@@ -180,9 +180,9 @@ def _is_public_ip(ip_str: str) -> bool:
         return False
 
 
-def check_url_accessibility(url: str, timeout: float = DEFAULT_ACCESSIBILITY_TIMEOUT) -> None:
+def check_url_accessibility(url: str, timeout: float = DEFAULT_ACCESSIBILITY_TIMEOUT) -> dict:
     """
-    Verifies that a syntactically valid URL resolves in DNS and its host is reachable.
+    Checks whether a syntactically valid URL resolves in DNS and its host is reachable.
 
     Performs:
       1. DNS resolution via socket.getaddrinfo (catches non-existent domains like https://pggggggg.com).
@@ -190,9 +190,11 @@ def check_url_accessibility(url: str, timeout: float = DEFAULT_ACCESSIBILITY_TIM
       3. Lightweight HEAD probe to confirm the web server accepts connections.
          Any HTTP status response (including 3xx/4xx/5xx) counts as accessible.
 
-    Raises:
-        ValueError: With a clear user-facing message when the domain cannot be resolved
-                    or the website is unreachable.
+    Returns:
+        Dict with keys:
+          - is_accessible: True | False | None (None when probe is skipped)
+          - status: 'accessible' | 'dns_not_found' | 'unreachable' | 'timeout' | 'skipped'
+          - message: User-facing explanation or None
     """
     cleaned = url.strip()
     has_explicit_scheme = cleaned.lower().startswith(("http://", "https://"))
@@ -201,37 +203,60 @@ def check_url_accessibility(url: str, timeout: float = DEFAULT_ACCESSIBILITY_TIM
     hostname = (parsed.hostname or "").lower()
 
     if not hostname or hostname in LOCAL_HOSTNAMES or _is_valid_ip(hostname):
-        return
+        return {
+            "is_accessible": None,
+            "status": "skipped",
+            "message": None,
+        }
 
     port = parsed.port or (443 if parsed.scheme == "https" else 80)
 
     try:
         addr_info = socket.getaddrinfo(hostname, port, type=socket.SOCK_STREAM)
-    except socket.gaierror as exc:
-        raise ValueError(
-            f"Website '{hostname}' could not be found or is not accessible. "
-            "Please check the URL and try again."
-        ) from exc
-    except OSError as exc:
-        raise ValueError(
-            f"Website '{hostname}' is not accessible. Please check the URL and try again."
-        ) from exc
+    except socket.gaierror:
+        return {
+            "is_accessible": False,
+            "status": "dns_not_found",
+            "message": (
+                f"Website '{hostname}' could not be found in DNS. "
+                "The domain does not exist, may be a typo, or could be a taken-down phishing link."
+            ),
+        }
+    except OSError:
+        return {
+            "is_accessible": False,
+            "status": "unreachable",
+            "message": (
+                f"Website '{hostname}' is not accessible. "
+                "The host could not be reached."
+            ),
+        }
 
     resolved_ips = {entry[4][0] for entry in addr_info if entry[4]}
     if not resolved_ips:
-        raise ValueError(
-            f"Website '{hostname}' could not be resolved. Please check the URL and try again."
-        )
+        return {
+            "is_accessible": False,
+            "status": "dns_not_found",
+            "message": (
+                f"Website '{hostname}' could not be resolved in DNS. "
+                "The domain does not exist or may be inactive."
+            ),
+        }
 
     # SSRF protection: do not send HTTP probes to private/internal/loopback addresses
     if not all(_is_public_ip(ip) for ip in resolved_ips):
-        return
+        return {
+            "is_accessible": None,
+            "status": "skipped",
+            "message": None,
+        }
 
     urls_to_try = [probe_url]
     if not has_explicit_scheme:
         urls_to_try.append(f"http://{cleaned}")
 
-    last_error_msg = None
+    last_status = None
+    last_message = None
     with httpx.Client(
         timeout=timeout,
         follow_redirects=False,
@@ -241,23 +266,40 @@ def check_url_accessibility(url: str, timeout: float = DEFAULT_ACCESSIBILITY_TIM
         for candidate_url in urls_to_try:
             try:
                 client.head(candidate_url)
-                return
+                return {
+                    "is_accessible": True,
+                    "status": "accessible",
+                    "message": None,
+                }
             except httpx.ConnectTimeout:
-                last_error_msg = (
+                last_status = "timeout"
+                last_message = (
                     f"Website '{hostname}' timed out and is not accessible. "
-                    "Please check the URL and try again."
+                    "The server did not respond in time."
                 )
             except httpx.ReadTimeout:
                 # TCP connection succeeded, server was just slow to respond
-                return
+                return {
+                    "is_accessible": True,
+                    "status": "accessible",
+                    "message": None,
+                }
             except httpx.ConnectError:
-                last_error_msg = (
+                last_status = "unreachable"
+                last_message = (
                     f"Website '{hostname}' is not accessible. "
-                    "Please check the URL and try again."
+                    "The server refused or dropped the connection."
                 )
             except httpx.HTTPError:
                 # Non-connection HTTP errors mean the server responded on the wire
-                return
+                return {
+                    "is_accessible": True,
+                    "status": "accessible",
+                    "message": None,
+                }
 
-    if last_error_msg:
-        raise ValueError(last_error_msg)
+    return {
+        "is_accessible": False,
+        "status": last_status or "unreachable",
+        "message": last_message or f"Website '{hostname}' is not accessible.",
+    }

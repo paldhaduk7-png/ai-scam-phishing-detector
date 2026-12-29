@@ -104,6 +104,21 @@ class DetectionResponse(BaseModel):
         description="Descriptive error explanation if input validation or inference failed.",
         examples=[None]
     )
+    is_accessible: Optional[bool] = Field(
+        default=None,
+        description="Whether the URL resolved and responded (URL channel only; None when skipped or non-URL).",
+        examples=[True]
+    )
+    reachability_status: Optional[str] = Field(
+        default=None,
+        description="Reachability check outcome: 'accessible', 'dns_not_found', 'unreachable', 'timeout', or 'skipped'.",
+        examples=["accessible"]
+    )
+    reachability_message: Optional[str] = Field(
+        default=None,
+        description="Human-readable explanation when a URL is unreachable or does not exist.",
+        examples=[None]
+    )
 
     model_config = ConfigDict(
         populate_by_name=True,

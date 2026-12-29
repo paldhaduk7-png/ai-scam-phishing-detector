@@ -275,11 +275,32 @@ def detect_threat(
     """
     try:
         analysis_content = request.content
+        reachability = None
         if request.content_type == "url":
             analysis_content = validate_url_for_analysis(request.content)
-            check_url_accessibility(analysis_content)
+            reachability = check_url_accessibility(analysis_content)
 
         result = detect_unified(analysis_content, request.content_type)
+
+        # Attach reachability metadata and elevate risk when a URL does not exist or is unreachable
+        if request.content_type == "url" and isinstance(reachability, dict):
+            result["is_accessible"] = reachability.get("is_accessible")
+            result["reachability_status"] = reachability.get("status")
+            result["reachability_message"] = reachability.get("message")
+
+            if reachability.get("is_accessible") is False:
+                status_kind = reachability.get("status")
+                min_risk = 75.0 if status_kind == "dns_not_found" else 65.0
+                current_risk = float(result.get("risk_percentage") or 0.0)
+                result["risk_percentage"] = round(max(current_risk, min_risk), 2)
+                result["is_phishing"] = True
+                result["predicted_label"] = 1
+                if status_kind == "dns_not_found":
+                    result["classification"] = "Phishing / Non-Existent Domain"
+                else:
+                    result["classification"] = "Phishing / Unreachable URL"
+                if not result.get("error"):
+                    result["error"] = reachability.get("message")
 
         try:
             subject_val = None
