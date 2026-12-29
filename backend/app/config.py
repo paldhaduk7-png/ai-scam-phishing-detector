@@ -89,7 +89,7 @@ class Settings:
         # JWT Settings
         self.jwt_secret_key: str = os.getenv("JWT_SECRET_KEY", "fallback-secret-key-for-dev-change-in-env")
         self.jwt_algorithm: str = os.getenv("JWT_ALGORITHM", "HS256")
-        self.access_token_expire_minutes: int = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "1440"))
+        self.access_token_expire_minutes: int = int(os.getenv("ACCESS_TOKEN_EXPIRE_MINUTES", "10080"))
 
         # Environment Detection (Render sets RENDER=true automatically)
         is_render = bool(os.getenv("RENDER") or os.getenv("RENDER_EXTERNAL_URL"))
